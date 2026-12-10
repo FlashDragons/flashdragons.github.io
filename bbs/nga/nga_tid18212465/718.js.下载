@@ -1,0 +1,37 @@
+(function () {
+  var bg_data = [{"pid":"718","hiturl":"https://new.wan.360.cn/wan/zone/yeyoujpzq/?src=lmcps100160101-cps","wnUrl":"","box":"https://ad-static-xg.tagtic.cn/ad-material/images/CxYAQPEY6Esl41ozmzf7zADGGiBoR1DjRTLzHvOP.jpg","txt":"","tid":1,"width":120,"height":240,"weight":-2001.066162109375,"time":10,"IsUnion":1,"type":0,"impTrackerList":["https://g1.tagtic.cn/don/wn?encode_nyg=cmVxaWQ9Vk9RUlAyNVZleUxnd2ttVEMzRnpnJmNvbz0wNTRkZmQ2NDllMTJkY2RlNWM1NzA1NjQ2OTRjYTUxODA5MjQ0ZDgwMmYyM2I0NWQ0ODY2MGMzNmUyMjNjYTVlJmRwaWQ9MDU0ZGZkNjQ5ZTEyZGNkZTVjNTcwNTY0Njk0Y2E1MTgwOTI0NGQ4MDJmMjNiNDVkNDg2NjBjMzZlMjIzY2E1ZSZvcz0zJnJlZj1odHRwcyUzQSUyRiUyRm5nYWJicy5jb20lMkYmYWR2ZXJ1c2VyaWQ9OTAzJm9yZGVyaWQ9Mjc1MjEmYWlkPTE2MjQ5JnByb3ZpbmNlSWQ9MTcmcGF5bWVudD1jcHQmYWRfZnJvbT0wJm1pZD0xNjI0OTEmZ3JvdXBfaWQ9MTYyNDkxJnBvc2l0aW9uPTY2NSZ3PTEyMCZoPTI0MCZjb3N0PTAmY29lZmZpY2llbnQ9MSZzbG90QmluZGluZz1zaW5nbGUmY29tcGFyZV9idWNrZXRfaWQ9YSZ0cmFmZmljX2J1Y2tldF9pZD1wMzMyMTQmaXNVbmlvbj0x&v_y=3f11497cf9d9f642d11e3194000ef079daeb9bf16a1089488060f87b3f644fef&"],"clkTrackerList":["https://g1.tagtic.cn/don/cl?encode_nyg=cmVxaWQ9Vk9RUlAyNVZleUxnd2ttVEMzRnpnJmNvbz0wNTRkZmQ2NDllMTJkY2RlNWM1NzA1NjQ2OTRjYTUxODA5MjQ0ZDgwMmYyM2I0NWQ0ODY2MGMzNmUyMjNjYTVlJmRwaWQ9MDU0ZGZkNjQ5ZTEyZGNkZTVjNTcwNTY0Njk0Y2E1MTgwOTI0NGQ4MDJmMjNiNDVkNDg2NjBjMzZlMjIzY2E1ZSZvcz0zJnJlZj1odHRwcyUzQSUyRiUyRm5nYWJicy5jb20lMkYmYWR2ZXJ1c2VyaWQ9OTAzJm9yZGVyaWQ9Mjc1MjEmYWlkPTE2MjQ5JnByb3ZpbmNlSWQ9MTcmcGF5bWVudD1jcHQmYWRfZnJvbT0wJm1pZD0xNjI0OTEmZ3JvdXBfaWQ9MTYyNDkxJnBvc2l0aW9uPTY2NSZ3PTEyMCZoPTI0MCZjb3N0PTAmY29lZmZpY2llbnQ9MSZzbG90QmluZGluZz1zaW5nbGUmY29tcGFyZV9idWNrZXRfaWQ9YSZ0cmFmZmljX2J1Y2tldF9pZD1wMzMyMTQmaXNVbmlvbj0x&v_y=3f11497cf9d9f642d11e3194000ef079daeb9bf16a1089488060f87b3f644fef"]}];
+
+  function request(urlList) {
+    for (var i = 0; i < urlList.length; i++) {
+      var url = urlList[i];
+      var x = document.createElement("script")
+      x.src = url;
+      document.getElementsByTagName("head")[0].appendChild(x);
+    }
+  }
+
+  if (bg_data.length > 0) {
+    var ref = bg_data[0].box.substring(bg_data[0].box.lastIndexOf('/'), bg_data[0].box.lastIndexOf('.'));
+    ngaAds.push({
+      "id": "bbs_ads22",
+      "isUnion": "" + bg_data[0].IsUnion + "",
+      "file": "" + bg_data[0].box + "",
+      "url": "" + bg_data[0].hiturl + "",
+      "title": "",
+      "width": "" + bg_data[0].width + "",
+      "height": "" + bg_data[0].height + "",
+      "date": "all",
+      "rate": "100",
+      "nolog": "1",
+      "type": "" + bg_data[0].type + "",
+      "sgid": bg_data[0].pid,
+      "refreshid": "" + ref + "",
+      "onload": function () {
+        request(bg_data[0].impTrackerList)
+      },
+      "onclick": function () {
+        request(bg_data[0].clkTrackerList)
+      }
+    });
+  }
+})();
