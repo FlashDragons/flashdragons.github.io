@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:52:08.013Z",
+  "updatedAt": "2026-12-12T11:53:33.441Z",
   "profile": {
     "steamid": "76561199654646467",
     "name": "FlashDragon",
@@ -9,7 +9,7 @@
   "summary": {
     "owned": 7,
     "played": 7,
-    "hours": 698.7,
+    "hours": 698.9,
     "average": 99.8
   },
   "games": {
@@ -530,7 +530,7 @@
           }
         ],
         "recommendations": {
-          "total": 324188
+          "total": 324200
         },
         "achievements": {
           "total": 100,
@@ -2728,7 +2728,7 @@
           }
         ],
         "recommendations": {
-          "total": 82267
+          "total": 82275
         },
         "achievements": {
           "total": 100,
@@ -4166,7 +4166,7 @@
           }
         ],
         "recommendations": {
-          "total": 206056
+          "total": 206084
         },
         "achievements": {
           "total": 50,
@@ -4692,17 +4692,17 @@
     "2356560": {
       "appid": 2356560,
       "name": "Monster Hunter Stories",
-      "playtime_2weeks": 19,
-      "playtime_forever": 19741,
+      "playtime_2weeks": 30,
+      "playtime_forever": 19753,
       "img_icon_url": "6475e52ed5007d7f918325b818e140b683dd8d24",
       "has_community_visible_stats": true,
-      "playtime_windows_forever": 19741,
+      "playtime_windows_forever": 19753,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0,
-      "rtime_last_played": 1796050337,
+      "rtime_last_played": 1797075657,
       "playtime_disconnected": 27,
-      "hours": 329,
+      "hours": 329.2,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2356560/header.jpg?t=1768870714",
       "store": {
         "type": "game",
@@ -4900,7 +4900,7 @@
           }
         ],
         "recommendations": {
-          "total": 1693
+          "total": 1695
         },
         "achievements": {
           "total": 50,
