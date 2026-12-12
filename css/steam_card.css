@@ -111,3 +111,17 @@
         grid-template-columns: 1fr;
     }
 }
+
+#steam-data {
+    container-type: inline-size;
+}
+
+#steam-data .row {
+    margin-inline: 0;
+}
+
+@container (max-width: 575.98px) {
+    #steam-data .games {
+        grid-template-columns: 1fr;
+    }
+}

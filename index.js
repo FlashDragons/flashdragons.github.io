@@ -138,7 +138,22 @@ const translations = {
         "mc39": "Playtime: ",
         "mc41": "Created: ",
         "mc43": "*Since December 24 2025, because the original file was damanged.",
-        "mc44": "Last updated: Nov 14, 2026 ·Manual update."
+        "mc44": "Last updated: Nov 14, 2026 ·Manual update.",
+        "steam0": "Steam Data",
+        "steam2": "Steam library showcase · top games by total playtime",
+        "steam3": "Owned games",
+        "steam5": "Played games",
+        "steam7": "Hours on record",
+        "steam9": "Average playtime",
+        "steam11": "Most played games",
+        "steam12": "Top 6",
+        "steam13": "Last update: ",
+        "steam14": "when the scheduled sync runs",
+        "steam15": " · Data calculated from the official Steam Web API.",
+        "steamPending": "Sync pending",
+        "steamHours": "hours",
+        "steamPlaytime": "Playtime: ",
+        "steamAchievements": "Achievements: "
     },
     "zh-hans": {
         "title": "FlashDragon的主页",
@@ -198,7 +213,22 @@ const translations = {
         "mc39": "游玩时长：",
         "mc41": "创建于：",
         "mc43": "*自2025年12月24日起，因为原始文件损坏了。",
-        "mc44": "最后更新：2026年11月14日 · 手动更新。"
+        "mc44": "最后更新：2026年11月14日 · 手动更新。",
+        "steam0": "Steam 数据",
+        "steam2": "Steam 游戏库展示 · 按总游玩时长排序的热门游戏",
+        "steam3": "拥有的游戏",
+        "steam5": "玩过的游戏",
+        "steam7": "总游玩时长",
+        "steam9": "平均游玩时长",
+        "steam11": "游玩时间最长的游戏",
+        "steam12": "前 6 名",
+        "steam13": "最后更新：",
+        "steam14": "计划同步运行时",
+        "steam15": " · 数据由 Steam 官方 Web API 计算。 ",
+        "steamPending": "等待同步",
+        "steamHours": "小时",
+        "steamPlaytime": "游玩时间：",
+        "steamAchievements": "成就："
     },
     "zh-hant": {
         "title": "FlashDragon的主頁",
@@ -258,7 +288,22 @@ const translations = {
         "mc39": "遊玩時長：",
         "mc41": "建立於：",
         "mc43": "*自2025年12月24日起，因為原始檔案損壞了。",
-        "mc44": "最後更新：2026年11月14日 · 手動更新。"
+        "mc44": "最後更新：2026年11月14日 · 手動更新。",
+        "steam0": "Steam 數據",
+        "steam2": "Steam 遊戲庫展示 · 按總遊玩時長排序的熱門遊戲",
+        "steam3": "擁有的遊戲",
+        "steam5": "玩過的遊戲",
+        "steam7": "總遊玩時長",
+        "steam9": "平均遊玩時長",
+        "steam11": "遊玩時間最長的遊戲",
+        "steam12": "前 6 名",
+        "steam13": "最後更新：",
+        "steam14": "排程同步執行時",
+        "steam15": " · 資料由 Steam 官方 Web API 計算。 ",
+        "steamPending": "等待同步",
+        "steamHours": "小時",
+        "steamPlaytime": "遊玩時間：",
+        "steamAchievements": "成就："
     }
 };
 
@@ -271,22 +316,24 @@ function changeLanguage(lang) {
         element.alt = translations[lang][element.dataset.keyAlt];
     });
     document.documentElement.lang = lang;
-    document.title = translations[lang].title;
-    document.getElementById('languageSelect').value = lang;
+    const select = document.getElementById('languageSelect');
+    document.title = select ? translations[lang].title : translations[lang].steam0;
+    updateSteamCard(lang, translations[lang]);
+    if (!select) return;
+    select.value = lang;
     document.querySelectorAll('[data-world]').forEach(element => {
         const value = minecraftWorlds[element.dataset.world][element.dataset.field];
         element.textContent = typeof value === 'string' ? value : value[lang];
         if (element.dataset.field === 'name') element.title = element.textContent;
     });
-    document.getElementById('steamDataFrame').src = `iframe/steam-data.html?lang=${lang}`;
     document.querySelectorAll('a[href^="wiki/"]').forEach(link => link.href = `wiki/?lang=${lang}`);
     document.querySelectorAll('a[href^="bbs/"]').forEach(link => link.href = `bbs/?lang=${lang}`);
     if (typeof updateDateDisplay === 'function') updateDateDisplay(new Date());
 }
 
 window.addEventListener('DOMContentLoaded', () => {
-    changeLanguage(siteLanguage.resolve());
-    document.getElementById('languageSelect').addEventListener('change', event => {
+    changeLanguage(window.siteLanguage?.resolve() ?? document.documentElement.lang.toLowerCase());
+    document.getElementById('languageSelect')?.addEventListener('change', event => {
         siteLanguage.save(event.target.value);
         changeLanguage(event.target.value);
     });

@@ -130,62 +130,6 @@
     </style>
 </head>
 <body>
-    <!-- STEAM_DATA_START -->
-    <script id="steam-data" type="application/json">
-    {
-      "updatedAt": "2026-12-11T11:37:16.547Z",
-      "profile": {
-        "name": "FlashDragon",
-        "avatar": "https://avatars.steamstatic.com/2046e46ff0fff3348ab0b945ad257ae7cc53965c_full.jpg",
-        "url": "https://steamcommunity.com/id/FlashDragon/"
-      },
-      "summary": {
-        "owned": 7,
-        "played": 7,
-        "hours": 697.7,
-        "average": 99.7
-      },
-      "games": [
-        {
-          "appid": 2356560,
-          "name": "Monster Hunter Stories",
-          "hours": 329,
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2356560/header.jpg?t=1768870714"
-        },
-        {
-          "appid": 582010,
-          "name": "Monster Hunter: World",
-          "hours": 267.1,
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg?t=1791439347"
-        },
-        {
-          "appid": 2852190,
-          "name": "Monster Hunter Stories 3: Twisted Reflection",
-          "hours": 55.7,
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2852190/de3717096a093d7bf9ab504563621bc17e37ccf4/header.jpg?t=1796191106"
-        },
-        {
-          "appid": 3065170,
-          "name": "Monster Hunter Wilds: Ascendance Beta test",
-          "hours": 15,
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065170/c23f56f792a888e18851a9cc045f01d8d6eedf6c/header.jpg?t=1796956105"
-        },
-        {
-          "appid": 1277400,
-          "name": "Monster Hunter Stories 2: Wings of Ruin",
-          "hours": 11.2,
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1277400/header.jpg?t=1768870791"
-        },
-        {
-          "appid": 2246340,
-          "name": "Monster Hunter Wilds",
-          "hours": 10.2,
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796956307"
-        }
-      ]
-    }
-    </script>
-    <!-- STEAM_DATA_END -->
 
     <main class="steam-card">
         <header class="profile">
@@ -220,58 +164,7 @@
         </section>
     </main>
 
-    <script>
-        const data = JSON.parse(document.getElementById('steam-data').textContent);
-        const formatNumber = new Intl.NumberFormat('en-US', { maximumFractionDigits: 1 });
-        const profileLinks = [document.getElementById('profile-link-avatar'), document.getElementById('profile-name')];
-
-        profileLinks.forEach((link) => { link.href = data.profile.url; });
-        document.getElementById('profile-name').textContent = data.profile.name;
-        document.getElementById('avatar').src = data.profile.avatar;
-        document.getElementById('owned').textContent = formatNumber.format(data.summary.owned);
-        document.getElementById('played').textContent = formatNumber.format(data.summary.played);
-        document.getElementById('hours').textContent = `${formatNumber.format(data.summary.hours)}h`;
-        document.getElementById('average').textContent = `${formatNumber.format(data.summary.average)}h`;
-
-        if (data.updatedAt) {
-            const updated = new Date(data.updatedAt);
-            const time = document.getElementById('updated');
-            time.dateTime = updated.toISOString();
-            time.textContent = updated.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
-        }
-
-        const games = [...data.games]
-            .sort((a, b) => (b.hours ?? -1) - (a.hours ?? -1))
-            .slice(0, 6);
-        const gamesRoot = document.getElementById('games');
-
-        games.forEach((game) => {
-            const link = document.createElement('a');
-            link.className = 'game';
-            link.href = `https://store.steampowered.com/app/${game.appid}/`;
-            link.target = '_blank';
-            link.rel = 'noopener';
-
-            const image = document.createElement('img');
-            image.src = game.image || `https://cdn.cloudflare.steamstatic.com/steam/apps/${game.appid}/header.jpg`;
-            image.alt = '';
-            image.loading = 'lazy';
-
-            const info = document.createElement('div');
-            info.className = 'game-info';
-            const name = document.createElement('div');
-            name.className = 'game-name';
-            name.textContent = game.name;
-            name.title = game.name;
-            const playtime = document.createElement('div');
-            playtime.className = 'playtime';
-            const strong = document.createElement('strong');
-            strong.textContent = game.hours == null ? 'Sync pending' : `${formatNumber.format(game.hours)} hours`;
-            playtime.append('Playtime: ', strong);
-            info.append(name, playtime);
-            link.append(image, info);
-            gamesRoot.append(link);
-        });
-    </script>
+    <script src="/js/steam-data.js"></script>
+    <script src="/index.js"></script>
 </body>
 </html>

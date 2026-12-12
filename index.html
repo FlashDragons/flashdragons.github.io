@@ -179,10 +179,42 @@
             </div>
             <div class="col-lg-6 col-md-6 d-flex">
                 <div class="border border-primary rounded p-3 bg-gradient w-100">
-                    <iframe title="Steam" id="steamDataFrame" data-auto-height src="iframe/steam-data.html?lang=en-us"
-                    style="background: transparent; border: 0px; width: 100%;"
-                    allowtransparency="true">
-                    </iframe>
+                    <section id="steam-data">
+                        <div class="container-fluid px-0">
+                            <div class="steam-card">
+                                <header class="steam-profile">
+                                    <a id="profile-link-avatar" href="#" target="_blank" rel="noopener">
+                                        <img id="avatar" class="steam-avatar" alt="Steam avatar">
+                                    </a>
+                                    <div class="steam-identity">
+                                        <h3><a id="profile-name" href="#" target="_blank" rel="noopener"></a></h3>
+                                        <p><span data-key="steam2">Steam library showcase · top games by total playtime</span></p>
+                                    </div>
+                                </header>
+                                <dl class="steam-summary">
+                                    <div><dt><span data-key="steam3">Owned games</span></dt><dd id="owned">—</dd></div>
+                                    <div><dt><span data-key="steam5">Played games</span></dt><dd id="played">—</dd></div>
+                                    <div><dt><span data-key="steam7">Hours on record</span></dt><dd id="hours">—</dd></div>
+                                    <div><dt><span data-key="steam9">Average playtime</span></dt><dd id="average">—</dd></div>
+                                </dl>
+                                <section class="steam-library" aria-labelledby="steam-library-heading">
+                                    <div class="row row-show" id="steam-library-heading">
+                                        <div class="col-9">
+                                            <h4><span data-key="steam11">Most played games</span></h4>
+                                        </div>
+                                        <div class="col-3 text-end">
+                                            <div class="text-secondary"><span data-key="steam12">Top 6</span></div>
+                                        </div>
+                                    </div>
+                                    <div id="games" class="games"></div>
+                                    <div class="text-secondary"><span data-key="steam13">
+                                        Last update: </span><time id="updated"><span data-key="steam14">when the scheduled sync runs</span></time><span data-key="steam15"> ·
+                                        Data calculated from the official Steam Web API.
+                                    </span></div>
+                                </section>
+                            </div>
+                        </div>
+                    </section>
                 </div>
             </div>
         </div>
@@ -206,8 +238,8 @@
     <script src="/js/index_body.js"></script>
     <script src="/js/clock_style.js"></script>
     <script src="/js/bootstrap.bundle.min.js"></script>
-    <script src="/js/auto_height_iframe.js"></script>
     <script src="/js/site-language.js"></script>
+    <script src="/js/steam-data.js"></script>
     <script src="/index.js"></script>
 </body>
 </html>
