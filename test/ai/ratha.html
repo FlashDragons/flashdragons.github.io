@@ -8,6 +8,7 @@
 <style>
 *{box-sizing:border-box}body{background:#a4e0f4;overflow:hidden;margin:0}
 #world{display:block;width:100vw;height:100vh;height:100dvh;user-select:none}
+#world.steady :is(.scrolling,#ltHead,#ltCape,#ltNavi,#ltLeg,#face,#saddle,#nearLeg,#farLeg){will-change:transform}
 #controls{position:fixed;bottom:max(3.7vh,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;align-items:center;background:linear-gradient(#20394aef,#122434f7);border:1.5px solid #ffe7a8;box-shadow:0 1px 0 2px #142436d6,0 6px 20px #08172255;padding:5px;border-radius:36px;gap:4px;color:#fff2cb;transition:opacity .25s}
 button{font:600 clamp(13px,1.6vw,16px)/1.1 "Microsoft YaHei",sans-serif;letter-spacing:.1em;border:none;border-radius:28px;color:inherit;background:none;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;padding:0 1.2em;white-space:nowrap;height:2.65em;transition:background-color .2s;touch-action:manipulation}
 button:hover{background:#ffffff24}button:focus-visible{outline:2px solid white;outline-offset:2px}
@@ -185,6 +186,15 @@ body.night #night kbd{border-color:#aecbff88;background:#152449;box-shadow:0 1px
     <path fill="url(#scaleNet)" class="free" d="M-13 8L-9-18 75-18 98-23 110 11 31 16Z"/>
     <path fill="url(#ivory)" class="detail" d="M-20-5Q-16-27 12-26L69-24 105-36 127-12 108-4 73-14 10-10-13 5Z"/>
     <path d="M9 7L33 14 71 8 95 15 44 14 13 21Z" fill="#872233" class="free"/>
+  </g>
+  <!-- 紫色握柄穿过掌心，外端的绿箍扣住从鞍头顶部折回的金色弯杆。 -->
+  <g id="saddleGrip" stroke-width="2.5">
+    <path d="M-29-2Q1 1 32-2L35 16Q4 21-29 16Z" fill="#811051"/>
+    <path d="M-27 10Q4 15 33 10L34 15Q5 19-27 15Z" fill="#520f39" stroke="none"/>
+    <path d="M-26 1Q1 4 29 1" fill="none" stroke="#c53670" stroke-width="1.8"/>
+    <path d="M-29-2L-23-2-23 17-29 16Z M28-2L33-3 37 16 31 17Z" fill="#417333" stroke-width="1.5"/>
+    <path d="M-26 0V13M30 0L32 9" fill="none" stroke="#a5c94e" stroke-width="1.6"/>
+    <path d="M17 3L22 5 17 8ZM18 10L24 12 18 15ZM28 6L29 12 24 9Z" fill="#ffe454" stroke="none"/>
   </g>
   <g id="drakeFoot">
     <use href="#hook" transform="translate(-19 -9) scale(-.83 .64) rotate(-12)"/>
@@ -574,6 +584,34 @@ body.night #night kbd{border-color:#aecbff88;background:#152449;box-shadow:0 1px
         <path d="M1256 462L1277 465 1304 487 1291 486ZM1286 470L1313 479 1331 498 1316 490ZM1304 463L1329 476 1337 495 1326 490Z" class="detail" fill="url(#blue)"/>
       </g>
     </g>
+    <!-- 左臂、左手和远侧握柄位于鞍座后方。 -->
+    <g id="ltLeftGrip" stroke="#301c27" stroke-width="3">
+      <path d="M978 260L1005 254L1028 295L1063 324L1054 343L1003 318Z" fill="#763322"/>
+      <g transform="translate(1103 340) scale(.93 1.04)">
+        <path d="M-32-13L-13-11Q2-9 6 6L1 20Q-7 27-18 20L-28 10-40 5Z" fill="#6e3426"/>
+        <use href="#saddleGrip"/>
+        <!-- 左拇指从上方搭住鞍把，露指手套在指节处收口。 -->
+        <path d="M-27-8Q-18-16-5-11L5-7 0 4-13 0-17 15-27 10" fill="#6e3426" stroke-width="2.5"/>
+        <path d="M-19-8Q-14-11-8-8" stroke="#bd6b3c" fill="none" stroke-width="2"/>
+        <path d="M5-7Q9-6 10-2Q12 4 7 6Q4 7 0 4Q0-2 5-7Z" fill="#ffbe70" stroke-width="2"/>
+        <path d="M5-3L7-1" fill="none" stroke="#ffe1a2" stroke-width="1.5"/>
+        <!-- 左手四指由下向上卷，皮革包住下方的指根。 -->
+        <path d="M-27 15Q-28 9-21 10Q-18 5-13 9Q-9 5-4 10Q2 7 5 14L7 19Q8 25 1 25Q-2 25-3 23Q-7 27-12 23Q-17 26-21 21Q-26 22-27 15Z" fill="#6e3426" stroke-width="2"/>
+        <path d="M-27 15Q-28 9-21 10Q-18 5-13 9Q-9 5-4 10Q2 7 5 14L6 17Q2 16-2 19Q-7 17-11 19Q-15 16-19 18Q-23 15-27 16Z" fill="#ffbe70" stroke-width="1.7"/>
+        <path d="M-21 10Q-19 12-19 18L-20 21M-13 9Q-11 12-11 19L-12 23M-4 10Q-2 13-2 19L-3 23" fill="none" stroke="#482025" stroke-width="1.5"/>
+      </g>
+      <g transform="rotate(26 1023 300)">
+        <path d="M1004 310L1017 278L1026 288L1038 282L1041 293L1081 298L1071 323L1015 319Z" fill="#bc5d1e"/>
+        <path d="M1018 290L1026 298L1035 291L1036 298L1075 302L1072 309L1023 304Z" fill="#f49a32" stroke="none"/>
+        <path d="M1065 297L1055 321M1071 298L1062 322" stroke="#79311c" fill="none" stroke-width="2"/>
+      </g>
+    </g>
+    <!-- 远侧弯杆从左腕前方经过，根部收入鞍头后方。 -->
+    <g id="farSaddleBow" stroke-width="3">
+      <path d="M1058 332C1084 290 1128 288 1148 315Q1168 342 1137 356.5L1133 337.5Q1145 331 1131 319Q1108 297 1072 340Z" fill="url(#gold)"/>
+      <path d="M1071 336Q1107 291 1134 316Q1151 332 1135 341" fill="none" stroke="#ae5a17" stroke-width="2.6"/>
+      <path d="M1080 313C1104 295 1133 299 1147 322" fill="none" stroke="#fffbb4" stroke-width="3.5"/>
+    </g>
     <!-- 鞍毯和金色扶手 -->
     <g id="saddle">
       <path d="M916 383L966 390 930 506 876 524 891 477Z" fill="#54222a"/>
@@ -585,10 +623,23 @@ body.night #night kbd{border-color:#aecbff88;background:#152449;box-shadow:0 1px
       <path d="M904 347L983 356 975 396 938 423 893 404Z" fill="#680f34" class="thin"/>
       <path d="M900 400L911 398 908 408 920 404 919 413 930 409 930 419 940 413 945 417 972 391 970 400 939 425Z" fill="#ffce50" class="free"/>
       <path d="M933 404L933 374 914 361 935 366 946 380 965 365 964 377 949 387 949 397 962 385 955 397 942 408 937 382 914 384 922 395 924 389 929 400 919 400 908 386 915 378 925 378 910 368 923 371Z" fill="#ffe073" class="free"/>
-      <path d="M1016 342L1049 325Q1083 321 1113 359L1092 406 1046 385Z" fill="#ec1262"/>
-      <path d="M1043 361L1070 345 1093 365 1079 375 1066 365 1073 359 1079 364M1076 394L1090 385 1102 374" stroke="#ffeb77" stroke-width="5" fill="none"/>
+      <!-- 鞍头底边保持在 387，隆起高度减半。两侧弯杆从顶部折回握柄。 -->
+      <path id="pommel" d="M1010 352L1036 335Q1048 328.7 1065 330L1102 357Q1107 371 1091 378L1080 387 1046 385Z" fill="#bc1054"/>
+      <path d="M1037 340Q1049 332 1063 335L1093 356" fill="none" stroke="#ff629b" stroke-width="3"/>
+      <path d="M1043 348Q1059 344 1074 355L1098 362 1078 382 1047 377Z" fill="#ed245d" stroke="none"/>
+      <path d="M1058 346Q1070 339 1078 349L1091 360Q1097 365 1103 359Q1103 372 1089 371L1071 359 1058 359Z" fill="#ffd331" stroke-width="2"/>
+      <circle cx="1068" cy="352" r="6.5" fill="#a4104d" stroke="#fff174" stroke-width="2"/>
+      <circle cx="1068" cy="352" r="2.8" fill="#ffde44" stroke="none"/>
+      <path d="M1072 360L1076 368 1080 364M1083 367L1086 375 1090 372" fill="#fff6cc" stroke-width="1.5"/>
       <path d="M992 456L1015 460 1012 476 956 476 957 461" fill="none" stroke-width="9"/>
       <path d="M992 456L1015 460 1012 476 956 476 957 461" fill="none" stroke-width="4" stroke="#fdda74"/>
+    </g>
+    <!-- 近侧弯杆挡住远侧握柄的末端，向后回弯到右手握柄。 -->
+    <g id="nearSaddleBow" stroke-width="3">
+      <path d="M1063 330Q1088 308 1110 340C1129 368 1124 388 1098 397L1094 379C1113 370 1090 323 1075 342Z" fill="url(#gold)"/>
+      <path d="M1072 337C1092 315 1121 371 1096 383" fill="none" stroke="#c97b16" stroke-width="2.5"/>
+      <path d="M1069 330Q1090 314 1109 346" fill="none" stroke="#ffffb2" stroke-width="3.5"/>
+      <path d="M1098 386Q1117 376 1102 350" fill="none" stroke="#fff8a6" stroke-width="3"/>
     </g>
     <g id="rider" stroke="#301c27" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="#fff8db">
   <!-- 兜帽下的猎装披风 -->
@@ -602,10 +653,6 @@ body.night #night kbd{border-color:#aecbff88;background:#152449;box-shadow:0 1px
       <path d="M822 266Q847 269 872 263M795 265L807 268" stroke="#ff8050" stroke-width="3" fill="none"/>
     </g>
   </g>
-  <!-- 远侧手臂 -->
-  <path d="M979 260L1006 260L1024 299L1073 327L1069 352L1001 322Z" fill="#763322"/>
-  <path d="M1014 312L1018 279L1024 289L1037 285L1040 299L1068 324L1058 342Z" fill="#bd631f" stroke-width="2"/>
-  <path d="M1060 326Q1077 323 1085 337L1080 352Q1078 357 1072 352L1064 342L1055 342Z" fill="#673225" stroke-width="2.5"/>
   <!-- 近侧腿，铁护膝和皮靴 -->
   <g id="ltLeg">
     <path d="M938 316Q917 348 943 361L1007 394L978 429L1004 445L1049 398Q1057 387 1047 376L989 328Z" fill="#0b9ab6"/>
@@ -641,6 +688,11 @@ body.night #night kbd{border-color:#aecbff88;background:#152449;box-shadow:0 1px
   <path d="M1003 234L997 246L1012 244L1015 238Z" fill="#941a27" stroke="none"/>
   <ellipse cx="999" cy="255" rx="7" ry="6" fill="#f6a434" stroke-width="1.9"/>
   <path d="M996 256L1002 253" stroke-width="2" stroke="#5b312d"/>
+  <!-- 纳比露的左臂伸到兜帽后，仍与身体同步起伏。 -->
+  <g id="ltNaviLeftArm" stroke="#47232a" stroke-width="2">
+    <path d="M914 216Q940 221 962 226L965 237Q944 236 923 233Z" fill="#f4b94d"/>
+    <path d="M959 221Q972 222 969 231Q968 236 957 234Z" fill="#995535"/>
+  </g>
   <!-- 琉特 -->
   <g id="ltHead">
     <path d="M1000 155Q1001 137 1011 135Q1016 135 1016 121C1031 137 1018 155 1013 160Z" fill="#2d2a3b" stroke-width="3"/>
@@ -654,11 +706,14 @@ body.night #night kbd{border-color:#aecbff88;background:#152449;box-shadow:0 1px
     <circle cx="949" cy="177" r="4" fill="#fd4a26" stroke-width="1.4"/>
     <path d="M983 241L977 194L985 164L1018 164L1036 183L1034 205L1041 213L1036 216Q1036 236 1025 240L1007 236L1003 242Z" fill="#ffc884" stroke-width="3.1"/>
     <path d="M1030 198L1028 181L1012 187L998 203L995 215L985 209L987 234L1004 240L1008 234Q1020 238 1027 237Q1013 233 1001 222L1008 199L1026 190Z" stroke="none" fill="#eb8e52"/>
-    <path d="M1000 212Q995 200 989 205C982 212 989 225 1000 221" fill="#ffbd7d" stroke-width="2.1"/>
-    <path d="M992 210Q995 209 997 215L994 216" fill="none" stroke="#ad4d37" stroke-width="1.7"/>
-    <path d="M992 199Q995 189 997 184L992 185L983 176L1002 152L1016 151L1013 143Q1032 148 1034 162L1049 158L1042 175L1053 179L1035 190L1037 182L1025 188L1014 194L1017 184L1002 198L1000 209Z" fill="#572820" stroke-width="2.7"/>
+    <path d="M983 212L981 182L1002 152L1016 151L1013 143Q1032 148 1034 162L1049 158L1042 175L1053 179L1035 190L1037 182L1025 188L1014 194L1017 184L1002 198L1000 211Q994 202 989 205Z" fill="#572820" stroke-width="2.7"/>
     <path d="M997 167L1011 155L1023 157L1019 153L1032 168L1041 165L1034 174L1027 171L1030 175L1019 172L1006 181L1008 175L995 182Z" fill="#9f5341" stroke="none"/>
     <path d="M1032 176L1023 181L1025 177L1005 189L1001 203L1018 182L1017 191Z" fill="#361b20" stroke="none"/>
+    <!-- 鬓发从兜帽内侧延伸到耳后。 -->
+    <path d="M986 201L998 186L994 195L1002 189L998 204L995 200L989 206Z" fill="#361b20" stroke="none"/>
+    <path d="M988 185L994 180L991 188L996 185L990 194L991 189L987 191Z" fill="#864030" stroke="none"/>
+    <path d="M1000 212Q995 200 989 205C982 212 989 225 1000 221" fill="#ffbd7d" stroke-width="2.1"/>
+    <path d="M992 210Q995 209 997 215L994 216" fill="none" stroke="#ad4d37" stroke-width="1.7"/>
     <path d="M1011 195Q1019 191 1028 197L1026 198Q1019 195 1011 195Z" fill="#441d19" stroke-width="1.25"/>
     <g id="ltEye">
       <path d="M1013 207Q1016 198 1025 201Q1030 205 1027 212Q1020 217 1015 212Z" fill="#fffdf2" stroke-width="1.25"/>
@@ -678,33 +733,7 @@ body.night #night kbd{border-color:#aecbff88;background:#152449;box-shadow:0 1px
     <path d="M966 164Q959 141 942 140Q930 140 926 130Q925 149 938 151Q949 153 945 164Q954 158 956 169Z" fill="#3d3342" stroke-width="2.7"/>
     <path d="M933 141Q954 143 957 156Q953 141 933 141" fill="#846075" stroke="none"/>
   </g>
-  <!-- 护肩和带牵绊石的手甲 -->
-  <path d="M938 269Q943 239 970 248L987 256L995 293L1009 311L988 332L971 321Z" fill="#202346"/>
-  <path d="M986 276Q984 298 976 296L997 313L995 292Z" fill="#111635" stroke="none"/>
-  <path d="M961 293L985 281L994 288L1010 316L990 337L975 323Z" fill="#834432" stroke-width="2.8"/>
-  <path d="M984 286L988 292L969 304L985 325L976 320L964 294Z" fill="#b66434" stroke="none"/>
-  <path d="M969 308L993 295M981 295L988 293M982 291L986 289" stroke="#432023" fill="none" stroke-width="1.7"/>
-  <path d="M939 278Q929 255 950 243Q979 237 989 274L993 279L954 295L947 286Z" fill="#a9b5c9" stroke-width="3"/>
-  <path d="M942 275Q936 262 946 252Q963 243 977 262L961 259L954 270Z" fill="#f2f6ff" stroke="none"/>
-  <path d="M978 260L989 279L954 293L950 284Q973 279 978 260Z" fill="#6b758d" stroke="none"/>
-  <path d="M950 286L990 272M971 277l3 3M974 275l3 4M977 273l4 4" stroke-width="1.3" fill="none"/>
-  <circle cx="956" cy="279" r="3" stroke-width="1.5" fill="#e0e8ed"/>
-  <path d="M1044 330L1062 336Q1077 336 1081 353L1076 363Q1068 370 1057 363L1047 353L1035 348Z" fill="#6e3426" stroke-width="3"/>
-  <path fill="#ffbe70" stroke-width="1.7" d="M1052 356Q1058 355 1060 360Q1065 356 1068 360Q1073 354 1077 359Q1080 365 1076 367Q1071 371 1067 368Q1061 371 1057 366Q1050 365 1052 356ZM1060 360L1061 365M1068 360L1069 365"/>
-  <path d="M977 325Q976 313 968 301Q979 307 987 304L993 291L1002 299L1012 289L1017 306L1056 333L1045 357L990 340Z" fill="#df7f21" stroke-width="3"/>
-  <path d="M976 309L988 310L996 298L1003 306L1010 298L1015 314L1030 322L1025 327L1007 314L1001 321L993 317L988 324Z" fill="#ffbe48" stroke="none"/>
-  <path d="M990 326L997 333L1026 340L1049 337L1042 354L993 338Z" fill="#9b4521" stroke="none"/>
-  <path d="M976 311Q990 313 989 326Q998 310 1006 322Q999 306 1014 305M1001 327l7 3M1009 326l4 2" fill="none" stroke-width="1.6" stroke="#7a351e"/>
-  <g transform="rotate(21 1041 339)">
-    <ellipse cx="1041" cy="339" rx="18" ry="19" fill="#7793af" stroke-width="2.6"/>
-    <path d="M1027 334L1032 335M1033 327L1036 331M1041 324L1041 330M1049 326L1047 330M1053 334L1056 333M1027 343L1030 342" stroke="#cfeaf3" stroke-width="3"/>
-    <circle cx="1041" cy="340" r="10.5" fill="#036786" stroke-width="2.1"/>
-    <path d="M1041 331L1049 339L1040 349L1033 339Z" fill="#20ecfd" stroke="none"/>
-    <path d="M1041 331L1049 339L1041 341Z" fill="#c9ffff" stroke="none"/>
-    <circle cx="1037" cy="335" r="2.6" stroke="none" fill="white"/>
-    <g class="nocturnal"><circle id="kinshipLight" cx="1041" cy="340" r="30" fill="url(#stoneLight)" stroke="none"/></g>
-  </g>
-  <!-- 纳比露坐在琉特的护肩上 -->
+  <!-- 纳比露的身体、右手和下肢都在护肩后面。 -->
   <g id="ltNavi" fill="#ffd477" stroke="#47232a" stroke-width="2.8">
     <g id="ltTail">
       <path d="M903 253C875 262 849 243 837 226L842 222Q871 249 901 245Z"/>
@@ -713,15 +742,14 @@ body.night #night kbd{border-color:#aecbff88;background:#152449;box-shadow:0 1px
     </g>
     <path d="M887 220Q874 248 894 257Q905 262 929 256L940 258L947 248L936 242L924 222Z"/>
     <path d="M884 231L898 235L898 248Q908 255 922 247L924 253Q901 261 890 253Q881 248 884 231Z" fill="#e99c42" stroke="none"/>
-    <path d="M907 246Q914 250 920 246Q938 240 938 252Q938 263 920 263Q906 263 904 254" stroke-width="2.1"/>
-    <path d="M926 247Q940 244 939 255Q938 263 927 263Z" fill="#995535" stroke-width="2"/>
-    <path d="M929 257L932 254M931 260L935 257" stroke="#ff946b" stroke-width="1.6"/>
-    <path d="M921 222L950 235Q956 241 949 245L924 240Z" fill="#f4b94d" stroke-width="2"/>
-    <path d="M942 231Q955 232 952 241Q951 247 940 244Z" fill="#995535" stroke-width="2"/>
+    <path d="M906 246Q918 249 927 246L948 247L950 261Q938 265 922 264Q907 264 904 254" stroke-width="2.1"/>
+    <path d="M936 248Q953 243 954 255Q953 264 937 264Z" fill="#995535" stroke-width="2"/>
     <path fill="#a55f34" stroke="none" d="M914 241q-1-8 4-7t3 9q-5 5-7-2m-5-9q2-7 4-1t-4 1m6-3q2-7 4-1t-4 1m6 1q5-7 4 1t-4-1"/>
-    <path d="M895 225Q891 237 905 242L923 250Q932 251 934 244Q936 239 929 236L911 224" stroke-width="2.2"/>
-    <path d="M923 234Q943 239 931 249L923 250L917 246Z" fill="#995535" stroke-width="2"/>
-    <path d="M927 246l4-3M930 247l3-2" stroke="#ff996f" stroke-width="1.4"/>
+    <g id="ltNaviRightArm">
+      <path d="M895 225Q893 238 911 243Q923 247 945 247L950 235Q927 236 912 224" stroke-width="2.2"/>
+      <path d="M941 234Q957 230 959 241Q960 248 950 250L939 247Z" fill="#995535" stroke-width="2"/>
+      <path d="M950 243l4-2M946 246l4-2" stroke="#ff996f" stroke-width="1.4"/>
+    </g>
     <g id="ltCatHead">
       <path d="M902 183Q900 162 913 146Q928 155 930 188Z" fill="#96512c"/>
       <path d="M906 177L913 153Q922 163 925 182Z" fill="#fa7855" stroke-width="1.5"/>
@@ -744,13 +772,48 @@ body.night #night kbd{border-color:#aecbff88;background:#152449;box-shadow:0 1px
       <path d="M907 211Q910 214 913 212Q916 209 919 212Q922 214 925 211Q914 225 907 211Z" fill="#f78671" stroke-width="1.6"/>
     </g>
   </g>
-</g>
-
-    <g>
-      <path d="M1075 343Q1134 352 1116 412L1102 423 1091 415Q1117 371 1069 358Z" fill="url(#gold)"/>
-      <path d="M1090 352Q1125 367 1110 403" fill="none" stroke="#fffaaf" stroke-width="4"/>
-      <path d="M1092 407L1118 414 1113 428 1086 422Z" fill="#650f44" class="detail"/>
-      <path d="M1097 411L1104 416 1099 421 1094 415ZM1109 414L1114 418 1109 424 1105 418Z" fill="#fff374" class="free"/>
+  <!-- 近侧上臂和护肩 -->
+  <path d="M938 269Q943 239 970 248L987 256L995 293L1009 311L988 332L971 321Z" fill="#202346"/>
+  <path d="M986 276Q984 298 976 296L997 313L995 292Z" fill="#111635" stroke="none"/>
+  <path d="M961 293L985 281L994 288L1010 316L990 337L975 323Z" fill="#834432" stroke-width="2.8"/>
+  <path d="M984 286L988 292L969 304L985 325L976 320L964 294Z" fill="#b66434" stroke="none"/>
+  <path d="M969 308L993 295M981 295L988 293M982 291L986 289" stroke="#432023" fill="none" stroke-width="1.7"/>
+  <path d="M939 278Q929 255 950 243Q979 237 989 274L993 279L954 295L947 286Z" fill="#a9b5c9" stroke-width="3"/>
+  <path d="M942 275Q936 262 946 252Q963 243 977 262L961 259L954 270Z" fill="#f2f6ff" stroke="none"/>
+  <path d="M978 260L989 279L954 293L950 284Q973 279 978 260Z" fill="#6b758d" stroke="none"/>
+  <path d="M950 286L990 272M971 277l3 3M974 275l3 4M977 273l4 4" stroke-width="1.3" fill="none"/>
+  <circle cx="956" cy="279" r="3" stroke-width="1.5" fill="#e0e8ed"/>
+    </g>
+    <!-- 右手与近侧把手，手甲在袖口处与上臂重叠。 -->
+    <g id="ltRightGrip" stroke="#301c27" stroke-width="3.5">
+      <g transform="translate(1064 380)">
+        <!-- 近侧看见右手手背，拇指绕在把手内侧，四指从上方扣下。 -->
+        <path d="M-25-3L-7 1Q0 10-6 15L-23 10Z" fill="#8a472e" stroke-width="2.4"/>
+        <use href="#saddleGrip"/>
+        <path d="M-35-13L-19-18Q-10-20-1-14L12-6Q18-2 17 9L16 16 8 19-16 12-36 4Z" fill="#773a2a" stroke-width="2.8"/>
+        <path d="M-21-12Q-12-17-4-12L8-5-5-8-12-6Z" fill="#b66238" stroke="none"/>
+        <!-- 右手从上往下扣，四个指套与手背相接，指尖越过鞍把下沿。 -->
+        <path d="M-14 0Q-12-5-6-2Q-1-4 3 1Q9 0 12 5Q19 5 17 14L13 25Q11 31 5 26Q-1 29-4 23Q-11 25-12 19Q-19 20-18 13Z" fill="#803e29" stroke-width="2.1"/>
+        <path d="M-17 8Q-13 6-10 9Q-6 7-2 11Q3 9 7 14Q12 12 16.5 16L13 25Q11 31 5 26Q-1 29-4 23Q-11 25-12 19Q-19 20-18 13Z" fill="#ffbe70" stroke-width="1.8"/>
+        <path d="M-17 13Q-15 17-11 15Q-10 21-3 19Q0 24 6 22Q10 26 14 20L12 25Q10 29 5 25Q0 28-4 22Q-10 24-12 18Q-17 19-17 13Z" fill="#ed9151" stroke="none"/>
+        <path d="M-10 9L-7 1M-2 11L1 3M7 14L10 7" fill="none" stroke="#482025" stroke-width="1.7"/>
+        <path d="M-12 19Q-13 15-10 9M-4 23Q-5 20-2 11M5 26Q4 23 7 14" fill="none" stroke="#743520" stroke-width="1.8"/>
+      </g>
+      <g transform="rotate(22 990 318)">
+        <path d="M977 325Q976 313 968 301Q979 307 987 304L993 291L1002 299L1012 289L1017 306L1056 333L1045 357L990 340Z" fill="#df7f21" stroke-width="3"/>
+        <path d="M976 309L988 310L996 298L1003 306L1010 298L1015 314L1030 322L1025 327L1007 314L1001 321L993 317L988 324Z" fill="#ffbe48" stroke="none"/>
+        <path d="M990 326L997 333L1026 340L1049 337L1042 354L993 338Z" fill="#9b4521" stroke="none"/>
+        <path d="M976 311Q990 313 989 326Q998 310 1006 322Q999 306 1014 305M1001 327l7 3M1009 326l4 2" fill="none" stroke-width="1.6" stroke="#7a351e"/>
+        <g transform="rotate(21 1041 339)">
+          <ellipse cx="1041" cy="339" rx="18" ry="19" fill="#7793af" stroke-width="2.6"/>
+          <path d="M1027 334L1032 335M1033 327L1036 331M1041 324L1041 330M1049 326L1047 330M1053 334L1056 333M1027 343L1030 342" stroke="#cfeaf3" stroke-width="3"/>
+          <circle cx="1041" cy="340" r="10.5" fill="#036786" stroke-width="2.1"/>
+          <path d="M1041 331L1049 339L1040 349L1033 339Z" fill="#20ecfd" stroke="none"/>
+          <path d="M1041 331L1049 339L1041 341Z" fill="#c9ffff" stroke="none"/>
+          <circle cx="1037" cy="335" r="2.6" stroke="none" fill="white"/>
+          <g class="nocturnal"><circle id="kinshipLight" cx="1041" cy="340" r="30" fill="url(#stoneLight)" stroke="none"/></g>
+        </g>
+      </g>
     </g>
   </g>
   <g id="nearLeg"></g>
@@ -831,9 +894,11 @@ const scenery=[
   ['bgFalls',.145,295],['bgHills',.31,540],['bgRoad',1,540],['bgGrass',1.24,540]
 ].map(([name,rate,drop])=>{
   const tile=$(name), layer=make($('valley'),'g');
-  // 让滚动图层跟随根 SVG 一起绘制，避免大窗口下独立合成的图块缺失。
+  // 配色稳定时复用滚动图层，渐变时统一绘制，避免大窗口下图块缺失。
+  layer.classList.add('scrolling');
   tile.before(layer);layer.append(tile);
-  return {name,layer,rate,drop,copies:[]};
+  const floor=tile.firstElementChild.getAttribute('d')?.match(/^(.*)V(?:1500|4000)H-1Z$/);
+  return {name,layer,rate,drop,copies:[],floor:floor?.[1]};
 });
 let width,height,night=false,dusk=0;
 const starGroups=Array.from({length:6},()=>make($('stars'),'g'));
@@ -863,9 +928,10 @@ function resize(){
   layoutSky();
   $('bgMeadow').style.display=height>970?'':'none';
   put($('world'),'viewBox', [800-width/2,450-height/2,width,height].join(' '));
-  for(const {name,layer,copies} of scenery){
+  for(const {name,layer,copies,floor} of scenery){
+    if(floor)path($(name).firstElementChild,floor+'V'+Math.ceil(452+height/2)+'H-1Z');
     copies.forEach(c=>c.remove());copies.length=0;
-    for(let i=Math.floor((800-width/2-270)/2400);i<=Math.floor((800+width/2+270)/2400)+1;i++){
+    for(let i=Math.floor((800-width/2-12)/2400);i<=Math.floor((800+width/2+12)/2400)+1;i++){
       if(i===0)continue;
       const c=use(layer,name);put(c,'x',i*2400);copies.push(c);
     }
@@ -948,23 +1014,31 @@ function hindLeg(nodes,phase,bob,f,t,far){
   const fall=sin(PI*p), swing=smooth(p);
   const hip=[754+(far?39:0),462+bob-(far?15:0)];
   const cx=833+(far?64:0)-s*stride+stride*swing;
-  const lift=fall*fall*(107+24*cos(PI*p));
-  const pitch=49*sin(2*PI*p)*fall+22*fall;
+  const lift=fall*fall*(77+18*cos(PI*p));
+  const pitch=35*sin(2*PI*p)*fall+22*fall;
   const sy=697-(far?18:0)-lift-max(0,96*sin(pitch*PI/180)-.72*lift);
-  const flightKick=9*cos(t*4+(far?2:0));
-  const heel=mix([cx,sy],[558+(far?140:0),569+bob+flightKick-(far?20:0)],f);
-  const toeTilt=lerp(pitch,26+flightKick*.6,f);
-  const hock=mix([cx-50+68*cos(PI*s*2+2.5),sy-100+fall*44],
-                 [615+(far?134:0),515+bob+flightKick],f);
+  // 腾空时双脚先下垂，再向尾巴方向收起，脚底向上。远侧腿稍微错开。
+  const flex=6*cos(t*tau*.86+(far?.4:0));
+  const flightKnee=[hip[0]-12,hip[1]+94];
+  const flightHock=[651+(far?51:0),484+bob-(far?13:0)+flex*.38];
+  const flightHeel=[557+(far?55:0),545+bob-(far?13:0)+flex];
+  const heel=mix([cx,sy],flightHeel,f);
+  const turn=smooth((f-.1)/.86);
+  const toeTilt=lerp(pitch,202+flex*.52,turn);
+  // 跑步时保持三段骨长，收腿时插值跗关节角度与投影长度，避免脚踝缩成一点。
+  const dx=flightHeel[0]-flightHock[0],dy=flightHeel[1]-flightHock[1];
+  const beta=lerp(1.12+.78*cos(tau*s+3.5),atan2(dy,dx),f);
+  const ankleLength=lerp(103,hypot(dx,dy),f);
+  const hock=[heel[0]-ankleLength*cos(beta),heel[1]-ankleLength*sin(beta)];
   const reach=len(hip,hock),a=atan2(hock[1]-hip[1],hock[0]-hip[0]);
-  const d=max(116,reach*.54);
-  const bend=Math.acos(min(1,max(-1,(d*d+reach**2-max(119,reach*.52)**2)/(2*d*max(reach,.001)))));
-  const knee=mix([hip[0]+d*cos(a-bend),hip[1]+d*sin(a-bend)],
-                 [741+(far?63:0),558+bob+flightKick],f);
+  const d=lerp(116,len(hip,flightKnee),f);
+  const shinLength=lerp(119,len(flightKnee,flightHock),f);
+  const bend=Math.acos(min(1,max(-1,(d*d+reach**2-shinLength**2)/(2*d*max(reach,.001)))));
+  const knee=[hip[0]+d*cos(a-bend),hip[1]+d*sin(a-bend)];
   xf(nodes.thigh,T(...hip)+R(angle(hip,knee)-90)+S(1,len(hip,knee)/98));
   xf(nodes.shin,T(...knee)+R(angle(knee,hock))+S(len(knee,hock)/102,1));
   xf(nodes.ankle,T(...hock)+R(angle(hock,heel))+S(len(hock,heel)/125,1));
-  xf(nodes.foot,T(...heel)+R(toeTilt,20,0));
+  xf(nodes.foot,T(...heel)+R(toeTilt,20*(1-turn),0));
 }
 
 // 每段鳞片的横轴沿关节连线，纵轴沿法线。投影缩短时保持同一排鳞片落在同一位置。
@@ -980,32 +1054,52 @@ function scalePanel(root,name,restLength){
   };
 }
 
-// 每侧翼由肩、肘、腕和四个翼指确定。
+// 从前缘到腰背，翼膜由两根翼间骨分成三个扇区。
 function buildWing(id,far){
   const root=$(id);
+  const web=shape(root,paint('canvas'),0),webShade=shape(root,paint('canvasCool'),0);
+  // 收翼时最靠近躯干的一片折到外侧两片后面，折回的膜边和花纹也要被遮住。
+  const rootMark=shape(root,'#854052',0);
+  const seam=shape(root,'none',3);
+  const membrane=shape(root,paint('canvas'),0);
+  const coolSide=shape(root,paint('canvasCool'),0);
+  const markings=[shape(root,'#854052',0),shape(root,'#854052',0),rootMark];
+  // 花纹跟随各自那一层的实际膜面裁切，折叠时也不会穿过外框。
+  function clipMarks(name,marks){
+    const clip=make($('scaleNet').parentNode,'clipPath',{id:id+name});
+    for(const mark of marks)put(mark,'clip-path',paint(clip.id));
+    return make(clip,'path',{});
+  }
+  const webClip=clipMarks('WebClip',[rootMark]);
+  const fabricClip=clipMarks('FabricClip',markings.slice(0,2));
+  const border=shape(root,'none',3.6);
+  // 从内到外依次绘制翼膜、两根翼间骨和整条主翼骨，收翼时肩甲也能遮住膜和骨根。
+  const ribs=Array.from({length:2},()=>({
+    rib:shape(root,paint('red'),2.4),glint:shape(root,'#ffad57',0)
+  }));
   const upper=shape(root,paint('red'),4), cap=shape(root,paint('hide'),3);
   const scales=scalePanel(root,'Shoulder',far?98:142);
-  const membrane=shape(root,paint(far?'canvasCool':'canvas'),3.6);
-  const ribs=Array.from({length:4},()=>({
-    vein:shape(root,'#843842',0), rib:shape(root,paint('red'),2.4),glint:shape(root,'#ffad57',0)
-  }));
   const baseColor=paint(far?'darkRed':'hide');
   const arm=shape(root,baseColor,4);
   const forearm=scalePanel(root,'Forearm',far?232:192);
   // 折翼时翼缘覆盖在前臂上，先盖住下层鳞片，避免两组纹理叠印。
-  const rimBase=shape(root,baseColor,0);
+  const rimBase=shape(root,baseColor,4);
   const outline=shape(root,'#922623',0);
   const leadingEdge=scalePanel(root,'LeadingEdge',far?420:525);
   const light=shape(root,'#ffb755',0);
-  const wristEdge=far?null:shape(root,'none',4);
   const nails=Array.from({length:5},()=>use(root,'spur'));
   const claw=use(root,'hook'),tip=use(root,'spur');
   if(far)for(const part of [upper,cap])put(part,'fill',baseColor);
-  return {upper,cap,scales,membrane,ribs,arm,outline,forearm,rimBase,leadingEdge,light,wristEdge,nails,claw,tip,far};
+  return {web,webShade,webClip,fabricClip,seam,markings,upper,cap,scales,membrane,coolSide,border,ribs,arm,outline,forearm,rimBase,leadingEdge,light,nails,claw,tip,far};
+}
+// 所有子面保持同一绕向。侧视投影折叠时，重合处仍有填色，内部接缝不描边。
+function wingPanel(o,a,b,control){
+  if((a[0]-o[0])*(b[1]-o[1])<(a[1]-o[1])*(b[0]-o[0]))[a,b]=[b,a];
+  return 'M'+o+'L'+a+(control?'Q'+control+' ':'L')+b+'Z';
 }
 const wingA=buildWing('farWing',true), wingB=buildWing('nearWing',false);
 function wing(wing,f,bob,beat,time,c){
-  const {upper,cap,scales,membrane,ribs,arm,outline,forearm,rimBase,leadingEdge,light,nails,claw,tip,far}=wing;
+  const {markings,upper,cap,scales,membrane,ribs,arm,outline,forearm,rimBase,leadingEdge,light,nails,claw,tip,far}=wing;
   const shift=far?1:0, swing=sin(c*tau*2-.5), pulse=sin(c*tau+.8);
   // 翼尖比手腕略晚换向，滑翔时保持细小的弹性起伏
   const glide=smooth((sin(time*1.04+.3)-.44)/.44);
@@ -1015,53 +1109,90 @@ function wing(wing,f,bob,beat,time,c){
   const lift=1.12*flap+.46*glide, outer=end+.53*glide;
   const P=(x,y,u,v)=>[lerp(x,u,f),lerp(y,v,f)+bob];
   const shoulder=[878+shift*55,434+bob];
-  const elbow=P(769+shift*33,431-18*shift-13*swing,698+shift*249,445-90*lift);
-  const wrist=P(1010+shift*80+pulse*17,546-55*shift+swing*39,765+shift*379+32*sin(beat)*power,432-188*lift+shift*9);
+  const elbow=P(769+shift*33,431-18*shift-13*swing,698+shift*185,445-90*lift);
+  const foldedWrist=[1010+shift*80+pulse*17,546-55*shift+swing*39+bob];
+  const foldedTip=[485+160*shift+9*swing,300-47*shift-swing*30+12*pulse+bob];
+  const wrist=mix(foldedWrist,[765+shift*379+32*sin(beat)*power,432-188*lift+shift*9+bob],f);
+  // 折起时以腕到翼尖为基线，翼骨间距不受步幅或上下摆动影响。
+  function foldedPoint(u,rise){
+    const p=mix(foldedWrist,foldedTip,u);
+    p[1]-=rise*(far?.85:1);
+    return p;
+  }
   const tips=[
-    P(485+160*shift+9*swing,300-47*shift-swing*30+12*pulse,243+shift*518+37*end**2,395-300*outer-18*shift),
-    P(565+135*shift,258-53*shift-swing*28,302+shift*480+10*end**2,426-189*outer-22*shift),
-    P(651+117*shift,301-51*shift-swing*23,392+shift*445,450-103*outer-22*shift),
-    P(727+102*shift,364-42*shift-swing*19,521+shift*388,463-45*outer-16*shift)
+    mix(foldedTip,[243+shift*518+37*end**2,395-300*outer-18*shift+bob],f),
+    mix(foldedPoint(.82,86),[321+shift*475+10*end**2,427-161*outer-22*shift+bob],f),
+    mix(foldedPoint(.60,119),[468+shift*405,453-62*outer-18*shift+bob],f)
   ];
   const base=along(shoulder,elbow,.68,31),a=along(shoulder,elbow,.39,66);
   const outside=along(shoulder,elbow,.61,-72);
   path(upper,'M'+shoulder+'Q'+a+' '+base+'L'+elbow+'Q'+outside+' '+[shoulder[0]-9,shoulder[1]+49]+'L'+[shoulder[0]+32,shoulder[1]+12]+'Z');
   const plate='M'+[shoulder[0]+25,shoulder[1]+6]+'Q'+[shoulder[0]-23,shoulder[1]-68]+' '+along(shoulder,elbow,.79,23)+'L'+elbow+'L'+along(shoulder,elbow,.6,-32)+'L'+along(shoulder,elbow,.67,-18)+'L'+along(shoulder,elbow,.27,-41)+'Z';
   path(cap,plate);scales(plate,shoulder,elbow);
-  const edge=[...tips,elbow];
-  let fabric='M'+wrist+'L'+tips[0];
+  // 翼膜沿腰背水平接到肩部，收翼和展翼共用同一条躯干附着线。
+  const flank=[647+151*shift,shoulder[1]];
+  // 收翼时，膜和两根翼间骨贴着主翼骨内侧折回，到肩甲下才分开。展翼时分叉回到腕关节。
+  const tuck=far?.36:(foldedWrist[1]-shoulder[1])/(foldedWrist[1]-foldedTip[1]);
+  const fan=mix(wrist,tips[0],tuck*(1-f));
+  const webElbow=[elbow[0],lerp(shoulder[1],elbow[1],f)];
+  const edge=[...tips,flank];
+  let fabric='';
+  let border='M'+tips[0];
   const face=(wrist[0]-tips[0][0])*(tips[2][1]-tips[0][1])-(wrist[1]-tips[0][1])*(tips[2][0]-tips[0][0]);
-  put(membrane,'fill',paint((face<0)!==far?'canvasCool':'canvas'));
-  for(let i=0;i<4;i++){
-    const r=edge[i],s=edge[i+1],h=mix(mix(r,s,.5),wrist,.12);
-    fabric+='Q'+h+' '+s;
-    // 翼膜纹样共用外缘的贝塞尔曲线。u 从腕到膜边，v 从一根翼指到相邻翼指。
-    const pt=(u,v)=>mix(wrist,mix(mix(r,h,v),mix(h,s,v),v),u);
-    path(ribs[i].vein,'M'+pt(.1,0)+'Q'+pt(.66,.02)+' '+pt(.93,.36)+'Q'+pt(.67,.17)+' '+pt(.53,.49)+'Q'+pt(.68,.87)+' '+pt(.9,.56)+'Q'+pt(.74,.98)+' '+pt(.45,.85)+'Q'+pt(.41,.65)+' '+pt(.29,.58)+'L'+pt(.12,1)+'Q'+pt(.37,.56)+' '+pt(.1,0)+'ZM'+pt(.77,.49)+'L'+pt(.68,.38)+'L'+pt(.61,.51)+'L'+pt(.68,.62)+'Z');
-    const size=(i===0?22:10)*(1-.7*min(1,f)*max(0,1-abs(face)/30000));
-    const B=(u,v)=>along(wrist,r,u,v*size);
-    path(ribs[i].rib,'M'+B(.02,1)+'Q'+B(.52,.63)+' '+B(1.025,.18)+'L'+B(1,-.22)+'Q'+B(.58,-.69)+' '+B(.02,-1)+'Z');
-    path(ribs[i].glint,'M'+B(.2,.43)+'L'+B(.94,0)+'L'+B(.42,.08)+'Z');
+  const shade=smooth(.5+(far?face:-face)/46000);
+  put(wing.coolSide,'opacity',shade);put(wing.webShade,'opacity',shade);
+  for(let i=0;i<markings.length;i++){
+    const r=edge[i],s=edge[i+1],h=mix(mix(r,s,.5),fan,i===2?.06:.105);
+    const panel=wingPanel(fan,r,s,h);
+    if(i===2){
+      const web=wingPanel(webElbow,flank,shoulder)+wingPanel(webElbow,fan,flank)+panel;
+      path(wing.web,web);path(wing.webShade,web);path(wing.webClip,web);
+      path(wing.seam,'M'+r+'Q'+h+' '+flank+'L'+shoulder);
+    }else{
+      fabric+=panel;
+      border+='Q'+h+' '+s;
+    }
+    // 沿翼膜曲边绘制向两侧弯出的枝状纹，靠近翼根处更宽。
+    const pt=(u,v)=>mix(fan,mix(mix(r,h,v),mix(h,s,v),v),u);
+    const curl=(u,v,w)=>'M'+pt(.05,v)+'Q'+pt(.3,v+w*.12)+' '+pt(u-.12,v+w*.15)
+      +'C'+pt(u+.03,v+w*.07)+' '+pt(u+.04,v+w*.52)+' '+pt(.95,v+w*.42)
+      +'Q'+pt(u+.08,v+w*.68)+' '+pt(u-.055,v+w*.4)
+      +'Q'+pt(u-.11,v+w*.29)+' '+pt(u-.18,v+w*.48)
+      +'Q'+pt(u-.16,v+w*.28)+' '+pt(.05,v+w*.21)+'Z';
+    const motif=i===0?curl(.6,1,-1):i===1?curl(.55,0,1)+curl(.57,1,-1):curl(.59,0,1)+curl(.7,1,-1);
+    path(markings[i],motif);
+    if(i===0)continue; // 外缘已有鳞甲，只有两个内部端点需要绘制翼骨
+    const bone=ribs[i-1];
+    const size=10*(1-.7*f*max(0,1-abs(face)/30000));
+    const B=(u,v)=>along(fan,r,u,v*size);
+    path(bone.rib,'M'+wrist+'Q'+B(.012,1)+' '+B(.06,1)+'Q'+B(.52,.63)+' '+B(1.04,0)+'Q'+B(.58,-.69)+' '+B(.06,-1)+'Q'+B(.012,-1)+' '+wrist+'Z');
+    path(bone.glint,'M'+B(.07,.48)+'L'+B(.94,0)+'L'+B(.26,.08)+'Z');
   }
-  path(membrane,fabric+'L'+wrist+'Z');
+  path(membrane,fabric);
+  path(wing.coolSide,fabric);
+  path(wing.fabricClip,fabric);
+  path(wing.border,border);
   const dir=angle(wrist,tips[0]);
   const W=(u,v)=>along(wrist,tips[0],u,v);
   const E=(u,v)=>along(elbow,wrist,u,v);
-  const inner='M'+E(-.07,-11)+'Q'+E(.16,-48)+' '+E(.61,-27)+'L'+W(.25,23);
+  // 前臂轮廓和鳞片一直连到腕关节。翼缘独立覆盖在上面，翻翼时不会切断前臂。
+  const armPath='M'+E(-.07,-11)+'Q'+E(.16,-48)+' '+E(.61,-27)
+    +'L'+E(.97,-24)+'Q'+E(1.1,-2)+' '+E(1,22)
+    +'L'+E(.7,22)+'Q'+E(.33,46)+' '+E(.08,20)+'Z';
+  path(arm,armPath);
+  forearm(armPath,elbow,wrist);
   const rim='Q'+W(.65,15)+' '+W(.95,22)+'L'+W(1,37)+'Q'+W(1.04,1)+' '+W(.97,-8)+'L'+W(.32,-21)+'Q'+W(.19,-29)+' '+W(0,-31)+'Q'+W(-.059,0)+' '+W(0,29);
-  const underside='L'+E(.7,22)+'Q'+E(.33,46)+' '+E(.08,20)+'Z';
-  path(arm,inner+rim+underside);
-  forearm(inner+'L'+W(0,29)+underside,elbow,wrist);
   const rimPath='M'+W(.25,23)+rim+'Z';
   path(rimBase,rimPath);
   leadingEdge(rimPath,wrist,tips[0]);
   path(outline,'M'+W(.89,-5)+'Q'+W(.38,-9)+' '+W(.04,-27)+'L'+W(.31,-18)+'Z');
   path(light,'M'+W(.89,16)+'L'+W(.46,7)+'L'+W(.27,18)+'L'+W(.54,6)+'Z');
-  if(wing.wristEdge)path(wing.wristEdge,'M'+W(.25,23)+'L'+W(0,29));
   xf(tip,T(...W(1,27))+R(dir-67)+S(.57,.52));
   const open=f*smooth((lift+.38)/.82);
   xf(claw,T(...wrist)+R(dir+180-17+f*14-61*open)+S(1.52,1.36));
-  nails.forEach((n,i)=>xf(n,T(...W(.135+i*.061,(-20+i)*(1-2*open)))+R(dir+176-172*open)+S(1.03-i*.133,(1.28-i*.206)*(1-.32*f-.36*sin(PI*open)))));
+  // 翼爪随翼面翻转而缩短，经过侧缘时不在画面内扫过半圈。
+  const projection=1-2*open;
+  nails.forEach((n,i)=>xf(n,T(...W(.135+i*.061,(-20+i)*projection))+R(dir+176+8*open)+S(1.03-i*.133,(1.28-i*.206)*(1-.32*f)*projection)));
 }
 
 function blink(n,x,y,time){
@@ -1090,7 +1221,10 @@ function character(t,c,f,beat){
   xf($('ltHead'),R(-2.05*follow+1.2*sin(t*2.5),990,240));
   xf($('ltCape'),R(4.2*sin(t*10)+2*sin(t*16)+5*f,968,250));
   xf($('ltCapeTip'),R(1.65*sin(t*10-1),951,265));
-  xf($('ltNavi'),T(0,2*sin(t*8))+R(2.6*sin(t*5),932,252));
+  // 以兜帽和护肩交界处为支点，身体晃动时双手仍搭在原位。
+  const naviMotion=R(2.6*sin(t*5)-1.6*sin(t*8),953,241);
+  xf($('ltNaviLeftArm'),naviMotion);
+  xf($('ltNavi'),naviMotion);
   xf($('ltCatHead'),R(-4*sin(t*4.36),901,227));
   xf($('ltTail'),R(14*sin(t*6),897,248));
   blink($('ltEye'),1020,207,t);
@@ -1123,6 +1257,7 @@ function updateLight(now){
   lightStart=now;
   $('world').style.setProperty('--dusk',smooth(dusk)*100+'%');
   if(dusk!==Number(night))lightFrame=requestAnimationFrame(updateLight);
+  else $('world').classList.add('steady');
 }
 function setNight(enabled,remember=true){
   night=enabled;
@@ -1131,6 +1266,7 @@ function setNight(enabled,remember=true){
   $('night').title=night?'切换到白天 (N)':'切换到夜间 (N)';
   document.querySelector('meta[name="theme-color"]').content=night?'#0b1640':'#a5dcd9';
   cancelAnimationFrame(lightFrame);
+  $('world').classList.remove('steady');
   if(!remember)dusk=Number(night);
   lightStart=performance.now();
   updateLight(lightStart);
