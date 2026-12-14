@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:42:18.254Z",
+  "updatedAt": "2026-12-14T10:01:55.017Z",
   "profile": {
     "steamid": "76561199654646467",
     "name": "FlashDragon",
@@ -9,24 +9,24 @@
   "summary": {
     "owned": 7,
     "played": 7,
-    "hours": 700,
-    "average": 100
+    "hours": 700.8,
+    "average": 100.1
   },
   "games": {
     "582010": {
       "appid": 582010,
       "name": "Monster Hunter: World",
-      "playtime_2weeks": 496,
-      "playtime_forever": 16046,
+      "playtime_2weeks": 459,
+      "playtime_forever": 16048,
       "img_icon_url": "6ec147f2d423f435e15eb79b3d82f771913de634",
       "has_community_visible_stats": true,
-      "playtime_windows_forever": 16046,
+      "playtime_windows_forever": 16048,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0,
-      "rtime_last_played": 1797091534,
+      "rtime_last_played": 1797176732,
       "playtime_disconnected": 0,
-      "hours": 267.4,
+      "hours": 267.5,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg?t=1791439347",
       "store": {
         "type": "game",
@@ -265,12 +265,12 @@
           "CAPCOM Co., Ltd."
         ],
         "price_overview": {
-          "currency": "EUR",
+          "currency": "USD",
           "initial": 2999,
           "final": 779,
           "discount_percent": 74,
-          "initial_formatted": "29,99€",
-          "final_formatted": "7,79€"
+          "initial_formatted": "$29.99",
+          "final_formatted": "$7.79"
         },
         "packages": [
           405536,
@@ -294,7 +294,7 @@
                 "packageid": 281619,
                 "percent_savings_text": "-74% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter: World - <span class=\"discount_original_price\">29,99€</span> 7,79€",
+                "option_text": "Monster Hunter: World - <span class=\"discount_original_price\">$29.99</span> $7.79",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
@@ -304,7 +304,7 @@
                 "packageid": 1194316,
                 "percent_savings_text": "-75% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter: World - DLC Collection - <span class=\"discount_original_price\">39,99€</span> 9,99€",
+                "option_text": "Monster Hunter: World - DLC Collection - <span class=\"discount_original_price\">$39.99</span> $9.99",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
@@ -314,7 +314,7 @@
                 "packageid": 1194317,
                 "percent_savings_text": "-25% ",
                 "percent_savings": 0,
-                "option_text": "MHW:I - DLC Collection - <span class=\"discount_original_price\">39,99€</span> 29,99€",
+                "option_text": "MHW:I - DLC Collection - <span class=\"discount_original_price\">$39.99</span> $29.99",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
@@ -324,7 +324,7 @@
                 "packageid": 1194318,
                 "percent_savings_text": "-30% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter World + Iceborne DLC Collection - <span class=\"discount_original_price\">49,99€</span> 34,99€",
+                "option_text": "Monster Hunter World + Iceborne DLC Collection - <span class=\"discount_original_price\">$49.99</span> $34.99",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
@@ -466,71 +466,71 @@
         ],
         "movies": [
           {
-            "id": 256769114,
-            "name": "191203_防衛隊派生武器_German_STEAM版",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256769114/movie.293x165.jpg?t=1578590962",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/582010/256095/eeee77d8f3df806f7b5e5be620043d74ea7c3492/1750555373/dash_av1.mpd?t=1578590962",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/256095/eeee77d8f3df806f7b5e5be620043d74ea7c3492/1750555373/dash_h264.mpd?t=1578590962",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/256095/eeee77d8f3df806f7b5e5be620043d74ea7c3492/1750555373/hls_264_master.m3u8?t=1578590962",
+            "id": 256769024,
+            "name": "191128_防衛隊派生武器_English_US_STEAM版",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256769024/movie.293x165.jpg?t=1578591085",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/582010/255950/5dffee8057c4005eb9c3f7c6443b16a42b58f208/1750555191/dash_av1.mpd?t=1578591085",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/255950/5dffee8057c4005eb9c3f7c6443b16a42b58f208/1750555191/dash_h264.mpd?t=1578591085",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/255950/5dffee8057c4005eb9c3f7c6443b16a42b58f208/1750555191/hls_264_master.m3u8?t=1578591085",
             "highlight": true
           },
           {
-            "id": 256769106,
-            "name": "191205_防具_防衛隊αシリーズ_German_STEAM版_take2",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256769106/movie.293x165.jpg?t=1578590970",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/582010/256087/0d0aa08b4bd8e2fca679d9c3599983d1f4f34c26/1750555246/dash_av1.mpd?t=1578590970",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/256087/0d0aa08b4bd8e2fca679d9c3599983d1f4f34c26/1750555246/dash_h264.mpd?t=1578590970",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/256087/0d0aa08b4bd8e2fca679d9c3599983d1f4f34c26/1750555246/hls_264_master.m3u8?t=1578590970",
+            "id": 256769016,
+            "name": "191128_防具_防衛隊αシリーズ_English_US_STEAM版",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256769016/movie.293x165.jpg?t=1578591094",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/582010/255941/34054b844ab7a7f2dfe3f3e81ee25d380c38fb2d/1750555138/dash_av1.mpd?t=1578591094",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/255941/34054b844ab7a7f2dfe3f3e81ee25d380c38fb2d/1750555138/dash_h264.mpd?t=1578591094",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/255941/34054b844ab7a7f2dfe3f3e81ee25d380c38fb2d/1750555138/hls_264_master.m3u8?t=1578591094",
             "highlight": true
           },
           {
-            "id": 256765473,
-            "name": "191016_MHW_ICEBORNE_SteamPV_German_1080_60p.mp4",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256765473/movie.293x165.jpg?t=1578591182",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/582010/249528/3363c704e3cbe25d66dd7dc37c0680f9baa0c9c3/1750555059/dash_av1.mpd?t=1578591182",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/249528/3363c704e3cbe25d66dd7dc37c0680f9baa0c9c3/1750555059/dash_h264.mpd?t=1578591182",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/249528/3363c704e3cbe25d66dd7dc37c0680f9baa0c9c3/1750555059/hls_264_master.m3u8?t=1578591182",
+            "id": 256765447,
+            "name": "191024_New_MHW_ICEBORNE_SteamPV_English_US_1080_60p_ESRB Teen.mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256765447/movie.293x165.jpg?t=1578591271",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/582010/249498/dcc771ca11402c9025f0314d775e3190d24a04ec/1750554963/dash_av1.mpd?t=1578591271",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/249498/dcc771ca11402c9025f0314d775e3190d24a04ec/1750554963/dash_h264.mpd?t=1578591271",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/249498/dcc771ca11402c9025f0314d775e3190d24a04ec/1750554963/hls_264_master.m3u8?t=1578591271",
             "highlight": true
           },
           {
-            "id": 256747423,
-            "name": "190318_MHW_steamPV_TW3_German_noPEGI.mp4",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256747423/movie.293x165.jpg?t=1578591378",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/582010/217170/bdf16b56f2786f5a51484468c48a49b6482f75ff/1750554782/dash_av1.mpd?t=1578591378",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/217170/bdf16b56f2786f5a51484468c48a49b6482f75ff/1750554782/dash_h264.mpd?t=1578591378",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/217170/bdf16b56f2786f5a51484468c48a49b6482f75ff/1750554782/hls_264_master.m3u8?t=1578591378",
+            "id": 256747421,
+            "name": "190318_MHW_steamPV_TW3_English(US).mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256747421/movie.293x165.jpg?t=1578591395",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/582010/217168/3ab164b28ffeabd076c22c27e8b8f846abcf75fa/1750554770/dash_av1.mpd?t=1578591395",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/217168/3ab164b28ffeabd076c22c27e8b8f846abcf75fa/1750554770/dash_h264.mpd?t=1578591395",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/217168/3ab164b28ffeabd076c22c27e8b8f846abcf75fa/1750554770/hls_264_master.m3u8?t=1578591395",
             "highlight": true
           },
           {
-            "id": 256746434,
-            "name": "190318_MHW_steamPV_AC_German_noPEGI.mp4",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256746434/movie.293x165.jpg?t=1578591486",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/582010/215397/bac616d28c865396b107b9d9d3a7568ad6d7499d/1750554624/dash_av1.mpd?t=1578591486",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/215397/bac616d28c865396b107b9d9d3a7568ad6d7499d/1750554624/dash_h264.mpd?t=1578591486",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/215397/bac616d28c865396b107b9d9d3a7568ad6d7499d/1750554624/hls_264_master.m3u8?t=1578591486",
+            "id": 256746431,
+            "name": "190318_MHW_steamPV_AC_English(US).mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256746431/movie.293x165.jpg?t=1578591504",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/582010/215394/61a0b06e3cff3fd9a309d694fe7a0721ea892d2a/1750554550/dash_av1.mpd?t=1578591504",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/215394/61a0b06e3cff3fd9a309d694fe7a0721ea892d2a/1750554550/dash_h264.mpd?t=1578591504",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/215394/61a0b06e3cff3fd9a309d694fe7a0721ea892d2a/1750554550/hls_264_master.m3u8?t=1578591504",
             "highlight": true
           },
           {
-            "id": 256737509,
-            "name": "181128_01_MHW_steamPV_U5_German.mp4",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256737509/movie.293x165.jpg?t=1578591586",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/582010/199261/d08c4570a1bf16bce9984ec95bc954133f99507e/1750555859/dash_av1.mpd?t=1578591586",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/199261/d08c4570a1bf16bce9984ec95bc954133f99507e/1750555859/dash_h264.mpd?t=1578591586",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/199261/d08c4570a1bf16bce9984ec95bc954133f99507e/1750555859/hls_264_master.m3u8?t=1578591586",
+            "id": 256737507,
+            "name": "181128_01_MHW_steamPV_U5_English(US).mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256737507/movie.293x165.jpg?t=1578591604",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/582010/199259/10627bbfcc21c2197b65775569e77ead38481f31/1750554290/dash_av1.mpd?t=1578591604",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/199259/10627bbfcc21c2197b65775569e77ead38481f31/1750554290/dash_h264.mpd?t=1578591604",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/199259/10627bbfcc21c2197b65775569e77ead38481f31/1750554290/hls_264_master.m3u8?t=1578591604",
             "highlight": true
           },
           {
-            "id": 256721596,
-            "name": "MH–WORLD_PCPV1_Germany_Multi_1080p_2997.mp4",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256721596/movie.293x165.jpg?t=1578591685",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/582010/171156/9f53c0ed4a992cbb9b5dd56b94b4a7db4eda78b4/1750554123/dash_av1.mpd?t=1578591685",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/171156/9f53c0ed4a992cbb9b5dd56b94b4a7db4eda78b4/1750554123/dash_h264.mpd?t=1578591685",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/171156/9f53c0ed4a992cbb9b5dd56b94b4a7db4eda78b4/1750554123/hls_264_master.m3u8?t=1578591685",
+            "id": 256721439,
+            "name": "MH–WORLD_PCPV1_US_Multi_1080p_2997.mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256721439/movie.293x165.jpg?t=1578591641",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/582010/170894/411f9f9d575f01d64b305552d1cf5d18b9883c59/1750554036/dash_av1.mpd?t=1578591641",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/170894/411f9f9d575f01d64b305552d1cf5d18b9883c59/1750554036/dash_h264.mpd?t=1578591641",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/582010/170894/411f9f9d575f01d64b305552d1cf5d18b9883c59/1750554036/hls_264_master.m3u8?t=1578591641",
             "highlight": true
           }
         ],
         "recommendations": {
-          "total": 324253
+          "total": 324307
         },
         "achievements": {
           "total": 100,
@@ -619,7 +619,7 @@
         },
         "release_date": {
           "coming_soon": false,
-          "date": "8 Aug, 2018"
+          "date": "Aug 8, 2018"
         },
         "support_info": {
           "url": "http://www.capcom.com/mhwsupport/",
@@ -1734,7 +1734,7 @@
           }
         ],
         "recommendations": {
-          "total": 11939
+          "total": 11940
         },
         "achievements": {
           "total": 48,
@@ -2539,12 +2539,12 @@
           }
         ],
         "price_overview": {
-          "currency": "IDR",
-          "initial": 51900000,
-          "final": 10380000,
+          "currency": "EUR",
+          "initial": 3999,
+          "final": 799,
           "discount_percent": 80,
-          "initial_formatted": "Rp 519 000",
-          "final_formatted": "Rp 103 800"
+          "initial_formatted": "39,99€",
+          "final_formatted": "7,99€"
         },
         "packages": [
           626191,
@@ -2568,61 +2568,61 @@
                 "packageid": 626191,
                 "percent_savings_text": "-80% ",
                 "percent_savings": 0,
-                "option_text": "MONSTER HUNTER RISE - <span class=\"discount_original_price\">Rp 519 000</span> Rp 103 800",
+                "option_text": "MONSTER HUNTER RISE - <span class=\"discount_original_price\">39,99€</span> 7,99€",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
-                "price_in_cents_with_discount": 10380000
+                "price_in_cents_with_discount": 799
               },
               {
                 "packageid": 692569,
                 "percent_savings_text": "-84% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter Rise + Sunbreak - <span class=\"discount_original_price\">Rp 779 000</span> Rp 124 640",
+                "option_text": "Monster Hunter Rise + Sunbreak - <span class=\"discount_original_price\">59,99€</span> 9,59€",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
-                "price_in_cents_with_discount": 12464000
+                "price_in_cents_with_discount": 959
               },
               {
                 "packageid": 692570,
                 "percent_savings_text": "-75% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter Rise + Sunbreak Deluxe - <span class=\"discount_original_price\">Rp 910 000</span> Rp 227 500",
+                "option_text": "Monster Hunter Rise + Sunbreak Deluxe - <span class=\"discount_original_price\">69,99€</span> 17,49€",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
-                "price_in_cents_with_discount": 22750000
+                "price_in_cents_with_discount": 1749
               },
               {
                 "packageid": 1194319,
                 "percent_savings_text": "-34% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter Rise - DLC Collection - <span class=\"discount_original_price\">Rp 389 000</span> Rp 256 740",
+                "option_text": "Monster Hunter Rise - DLC Collection - <span class=\"discount_original_price\">29,99€</span> 19,79€",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
-                "price_in_cents_with_discount": 25674000
+                "price_in_cents_with_discount": 1979
               },
               {
                 "packageid": 1194320,
                 "percent_savings_text": "-25% ",
                 "percent_savings": 0,
-                "option_text": "MHR:SB - DLC Collection - <span class=\"discount_original_price\">Rp 519 000</span> Rp 389 250",
+                "option_text": "MHR:SB - DLC Collection - <span class=\"discount_original_price\">39,99€</span> 29,99€",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
-                "price_in_cents_with_discount": 38925000
+                "price_in_cents_with_discount": 2999
               },
               {
                 "packageid": 1194321,
                 "percent_savings_text": "-34% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter Rise + Sunbreak DLC Collection - <span class=\"discount_original_price\">Rp 779 000</span> Rp 514 140",
+                "option_text": "Monster Hunter Rise + Sunbreak DLC Collection - <span class=\"discount_original_price\">59,99€</span> 39,59€",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
-                "price_in_cents_with_discount": 51414000
+                "price_in_cents_with_discount": 3959
               }
             ]
           }
@@ -2718,12 +2718,12 @@
         ],
         "movies": [
           {
-            "id": 256850910,
-            "name": "SnowPC_PV1_51_ASIA-ENG_Steamストア用.mp4",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256850910/movie.293x165.jpg?t=1633009828",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1446780/400067/8f20eca5ef6d3c1acfd2f14274ede8737bd4c6bf/1750688507/dash_av1.mpd?t=1633009828",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1446780/400067/8f20eca5ef6d3c1acfd2f14274ede8737bd4c6bf/1750688507/dash_h264.mpd?t=1633009828",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1446780/400067/8f20eca5ef6d3c1acfd2f14274ede8737bd4c6bf/1750688507/hls_264_master.m3u8?t=1633009828",
+            "id": 256850917,
+            "name": "SnowPC_PV1_58_GE_Steamストア用_RE.mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256850917/movie.293x165.jpg?t=1633009779",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1446780/400077/781ec4fda6ce52b61be5af74192452dc9cbe7fb6/1750688575/dash_av1.mpd?t=1633009779",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1446780/400077/781ec4fda6ce52b61be5af74192452dc9cbe7fb6/1750688575/dash_h264.mpd?t=1633009779",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1446780/400077/781ec4fda6ce52b61be5af74192452dc9cbe7fb6/1750688575/hls_264_master.m3u8?t=1633009779",
             "highlight": true
           },
           {
@@ -2737,7 +2737,7 @@
           }
         ],
         "recommendations": {
-          "total": 82298
+          "total": 82324
         },
         "achievements": {
           "total": 100,
@@ -4175,7 +4175,7 @@
           }
         ],
         "recommendations": {
-          "total": 206179
+          "total": 206266
         },
         "achievements": {
           "total": 50,
@@ -4909,7 +4909,7 @@
           }
         ],
         "recommendations": {
-          "total": 1697
+          "total": 1700
         },
         "achievements": {
           "total": 50,
@@ -5808,7 +5808,7 @@
           }
         ],
         "recommendations": {
-          "total": 6197
+          "total": 6199
         },
         "achievements": {
           "total": 52,
@@ -6343,16 +6343,16 @@
     "3065170": {
       "appid": 3065170,
       "name": "Monster Hunter Wilds: Ascendance Beta test",
-      "playtime_2weeks": 70,
-      "playtime_forever": 969,
+      "playtime_2weeks": 117,
+      "playtime_forever": 1015,
       "img_icon_url": "bae6bcf632448a61309a518f85fb174a7313630e",
-      "playtime_windows_forever": 969,
+      "playtime_windows_forever": 1015,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0,
-      "rtime_last_played": 1797094118,
+      "rtime_last_played": 1797179338,
       "playtime_disconnected": 0,
-      "hours": 16.2,
+      "hours": 16.9,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065170/c23f56f792a888e18851a9cc045f01d8d6eedf6c/header.jpg?t=1796956105",
       "store": {
         "type": "game",
