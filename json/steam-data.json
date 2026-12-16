@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:04:44.829Z",
+  "updatedAt": "2026-12-16T09:53:34.895Z",
   "profile": {
     "steamid": "76561199654646467",
     "name": "FlashDragon",
@@ -9,24 +9,24 @@
   "summary": {
     "owned": 7,
     "played": 7,
-    "hours": 701.5,
-    "average": 100.2
+    "hours": 702.6,
+    "average": 100.4
   },
   "games": {
     "582010": {
       "appid": 582010,
       "name": "Monster Hunter: World",
-      "playtime_2weeks": 367,
-      "playtime_forever": 16094,
+      "playtime_2weeks": 429,
+      "playtime_forever": 16156,
       "img_icon_url": "6ec147f2d423f435e15eb79b3d82f771913de634",
       "has_community_visible_stats": true,
-      "playtime_windows_forever": 16094,
+      "playtime_windows_forever": 16156,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0,
-      "rtime_last_played": 1797349947,
+      "rtime_last_played": 1797353643,
       "playtime_disconnected": 0,
-      "hours": 268.2,
+      "hours": 269.3,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg?t=1791439347",
       "store": {
         "type": "game",
@@ -530,7 +530,7 @@
           }
         ],
         "recommendations": {
-          "total": 324360
+          "total": 324393
         },
         "achievements": {
           "total": 100,
@@ -1469,12 +1469,12 @@
           }
         ],
         "price_overview": {
-          "currency": "JPY",
-          "initial": 399000,
-          "final": 99700,
+          "currency": "USD",
+          "initial": 3999,
+          "final": 999,
           "discount_percent": 75,
-          "initial_formatted": "¥ 3,990",
-          "final_formatted": "¥ 997"
+          "initial_formatted": "$39.99",
+          "final_formatted": "$9.99"
         },
         "packages": [
           444793,
@@ -1496,41 +1496,41 @@
                 "packageid": 444793,
                 "percent_savings_text": "-75% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter Stories 2: Wings of Ruin - <span class=\"discount_original_price\">¥ 3,990</span> ¥ 997",
+                "option_text": "Monster Hunter Stories 2: Wings of Ruin - <span class=\"discount_original_price\">$39.99</span> $9.99",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
-                "price_in_cents_with_discount": 99700
+                "price_in_cents_with_discount": 999
               },
               {
                 "packageid": 1044762,
                 "percent_savings_text": "-75% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter Stories Collection - <span class=\"discount_original_price\">¥ 5,990</span> ¥ 1,497",
+                "option_text": "Monster Hunter Stories Collection - <span class=\"discount_original_price\">$59.99</span> $14.99",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
-                "price_in_cents_with_discount": 149700
+                "price_in_cents_with_discount": 1499
               },
               {
                 "packageid": 1120457,
                 "percent_savings_text": "-70% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter Stories 2: Wings of Ruin Deluxe Edition - <span class=\"discount_original_price\">¥ 4,990</span> ¥ 1,497",
+                "option_text": "Monster Hunter Stories 2: Wings of Ruin Deluxe Edition - <span class=\"discount_original_price\">$49.99</span> $14.99",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
-                "price_in_cents_with_discount": 149700
+                "price_in_cents_with_discount": 1499
               },
               {
                 "packageid": 1044764,
                 "percent_savings_text": "-72% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter Stories Deluxe Collection - <span class=\"discount_original_price\">¥ 6,990</span> ¥ 1,957",
+                "option_text": "Monster Hunter Stories Deluxe Collection - <span class=\"discount_original_price\">$69.99</span> $19.59",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
-                "price_in_cents_with_discount": 195700
+                "price_in_cents_with_discount": 1959
               }
             ]
           }
@@ -1634,84 +1634,93 @@
         ],
         "movies": [
           {
-            "id": 257058207,
-            "name": "14_RUSH_OP_Multi_Owned_JP",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257058207/movie.293x165.jpg?t=1727337734",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/760888/2deb928fdb7a309a202c323d9b21c7f73b6d676a/1750661497/dash_av1.mpd?t=1727337734",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/760888/2deb928fdb7a309a202c323d9b21c7f73b6d676a/1750661497/dash_h264.mpd?t=1727337734",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/760888/2deb928fdb7a309a202c323d9b21c7f73b6d676a/1750661497/hls_264_master.m3u8?t=1727337734",
+            "id": 257058213,
+            "name": "20_RUSH_OP_Multi_Owned_US",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257058213/movie.293x165.jpg?t=1727337698",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/760896/fed87d458c4c03c3dac06a11f636a3da9a2f2991/1750661565/dash_av1.mpd?t=1727337698",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/760896/fed87d458c4c03c3dac06a11f636a3da9a2f2991/1750661565/dash_h264.mpd?t=1727337698",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/760896/fed87d458c4c03c3dac06a11f636a3da9a2f2991/1750661565/hls_264_master.m3u8?t=1727337698",
             "highlight": true
           },
           {
-            "id": 256856711,
-            "name": "RUSH_TGS_20_JP_Steam.mp4",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256856711/movie.293x165.jpg?t=1634788796",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/410484/ad90a1f75531b3c3520ee5a0c95cbfe2b766132f/1750661218/dash_av1.mpd?t=1634788796",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/410484/ad90a1f75531b3c3520ee5a0c95cbfe2b766132f/1750661218/dash_h264.mpd?t=1634788796",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/410484/ad90a1f75531b3c3520ee5a0c95cbfe2b766132f/1750661218/hls_264_master.m3u8?t=1634788796",
+            "id": 256856717,
+            "name": "RUSH_TGS_25_US_Steam.mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256856717/movie.293x165.jpg?t=1634788756",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/410491/8849200aa1df161a63eec7d12387bc70fc88dc96/1750661238/dash_av1.mpd?t=1634788756",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/410491/8849200aa1df161a63eec7d12387bc70fc88dc96/1750661238/dash_h264.mpd?t=1634788756",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/410491/8849200aa1df161a63eec7d12387bc70fc88dc96/1750661238/hls_264_master.m3u8?t=1634788756",
             "highlight": true
           },
           {
-            "id": 256853754,
-            "name": "RUSH_TU4_20_JP_Steam.mp4",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256853754/movie.293x165.jpg?t=1632976960",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/405331/c49f112611476f9f4823dacbfceeaded3a833f60/1750661106/dash_av1.mpd?t=1632976960",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/405331/c49f112611476f9f4823dacbfceeaded3a833f60/1750661106/dash_h264.mpd?t=1632976960",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/405331/c49f112611476f9f4823dacbfceeaded3a833f60/1750661106/hls_264_master.m3u8?t=1632976960",
+            "id": 256853764,
+            "name": "RUSH_TU4_25_US_Steam.mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256853764/movie.293x165.jpg?t=1632976918",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/405343/143d174b3989324fbb33f97fac00c193c33607ff/1750661120/dash_av1.mpd?t=1632976918",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/405343/143d174b3989324fbb33f97fac00c193c33607ff/1750661120/dash_h264.mpd?t=1632976918",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/405343/143d174b3989324fbb33f97fac00c193c33607ff/1750661120/hls_264_master.m3u8?t=1632976918",
             "highlight": true
           },
           {
-            "id": 256849932,
-            "name": "RUSH_TU3_20_JP_Steam.mp4",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256849932/movie.293x165.jpg?t=1630549999",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/398080/842485780f7a833e0fe87aa3c5902cac68d425db/1750660877/dash_av1.mpd?t=1630549999",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/398080/842485780f7a833e0fe87aa3c5902cac68d425db/1750660877/dash_h264.mpd?t=1630549999",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/398080/842485780f7a833e0fe87aa3c5902cac68d425db/1750660877/hls_264_master.m3u8?t=1630549999",
+            "id": 256849937,
+            "name": "RUSH_TU3_25_US_Steam.mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256849937/movie.293x165.jpg?t=1630549956",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/398085/041d0d6a7c78e299337e6e23daf00a27f3c23214/1750661350/dash_av1.mpd?t=1630549956",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/398085/041d0d6a7c78e299337e6e23daf00a27f3c23214/1750661350/dash_h264.mpd?t=1630549956",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/398085/041d0d6a7c78e299337e6e23daf00a27f3c23214/1750661350/hls_264_master.m3u8?t=1630549956",
             "highlight": true
           },
           {
-            "id": 256845459,
-            "name": "RUSH_TU2_20_JP_Steam.mp4",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256845459/movie.293x165.jpg?t=1628124966",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/390207/435cef959eae135545c6341d750796b74c4657bb/1750661154/dash_av1.mpd?t=1628124966",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/390207/435cef959eae135545c6341d750796b74c4657bb/1750661154/dash_h264.mpd?t=1628124966",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/390207/435cef959eae135545c6341d750796b74c4657bb/1750661154/hls_264_master.m3u8?t=1628124966",
+            "id": 256845464,
+            "name": "RUSH_TU2_25_US_Steam.mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256845464/movie.293x165.jpg?t=1628124931",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/390212/aab1c961ed00cf069f947b56e25ec15ec733b868/1750660820/dash_av1.mpd?t=1628124931",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/390212/aab1c961ed00cf069f947b56e25ec15ec733b868/1750660820/dash_h264.mpd?t=1628124931",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/390212/aab1c961ed00cf069f947b56e25ec15ec733b868/1750660820/hls_264_master.m3u8?t=1628124931",
             "highlight": true
           },
           {
-            "id": 256838924,
-            "name": "Rush_PV5_33_JP_Multi_RE.mp4",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838924/movie.293x165.jpg?t=1626058889",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/377218/db585703a47c65a9447a1641f5410e10abc7dee8/1750661937/dash_av1.mpd?t=1626058889",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/377218/db585703a47c65a9447a1641f5410e10abc7dee8/1750661937/dash_h264.mpd?t=1626058889",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/377218/db585703a47c65a9447a1641f5410e10abc7dee8/1750661937/hls_264_master.m3u8?t=1626058889",
+            "id": 256841610,
+            "name": "Rush_PV6_38_US_Multi_RE.mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256841610/movie.293x165.jpg?t=1626058915",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/382141/ebc5c34d321c9c7e96cf27746b564aeee6a99f00/1750660679/dash_av1.mpd?t=1626058915",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/382141/ebc5c34d321c9c7e96cf27746b564aeee6a99f00/1750660679/dash_h264.mpd?t=1626058915",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/382141/ebc5c34d321c9c7e96cf27746b564aeee6a99f00/1750660679/hls_264_master.m3u8?t=1626058915",
             "highlight": true
           },
           {
-            "id": 256836222,
-            "name": "RUSH_PV4_33_JP_Multi_差替え.mp4",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256836222/movie.293x165.jpg?t=1622083624",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/372556/2e843fbffc51fc5da242580df8c51c50b6369b47/1750659986/dash_av1.mpd?t=1622083624",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/372556/2e843fbffc51fc5da242580df8c51c50b6369b47/1750659986/dash_h264.mpd?t=1622083624",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/372556/2e843fbffc51fc5da242580df8c51c50b6369b47/1750659986/hls_264_master.m3u8?t=1622083624",
+            "id": 256838929,
+            "name": "Rush_PV5_38_US_Multi.mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256838929/movie.293x165.jpg?t=1626058853",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/377223/40479abafb86a02bce83707a0644371b2efa3e10/1750660279/dash_av1.mpd?t=1626058853",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/377223/40479abafb86a02bce83707a0644371b2efa3e10/1750660279/dash_h264.mpd?t=1626058853",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/377223/40479abafb86a02bce83707a0644371b2efa3e10/1750660279/hls_264_master.m3u8?t=1626058853",
             "highlight": true
           },
           {
-            "id": 256832477,
-            "name": "40_RUSH_PV3_JP_Multi.mp4",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256832477/movie.293x165.jpg?t=1619588613",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/365545/4e97f6d6c60bcc81db726810f36ed27f81552b88/1750659833/dash_av1.mpd?t=1619588613",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/365545/4e97f6d6c60bcc81db726810f36ed27f81552b88/1750659833/dash_h264.mpd?t=1619588613",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/365545/4e97f6d6c60bcc81db726810f36ed27f81552b88/1750659833/hls_264_master.m3u8?t=1619588613",
+            "id": 256836227,
+            "name": "RUSH_PV4_38_US_Multi_差替え.mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256836227/movie.293x165.jpg?t=1622083588",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/372561/1f738cd78e7ec3290005b6adbb1b2a974a74dd72/1750659998/dash_av1.mpd?t=1622083588",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/372561/1f738cd78e7ec3290005b6adbb1b2a974a74dd72/1750659998/dash_h264.mpd?t=1622083588",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/372561/1f738cd78e7ec3290005b6adbb1b2a974a74dd72/1750659998/hls_264_master.m3u8?t=1622083588",
             "highlight": true
           },
           {
-            "id": 256829808,
-            "name": "72_RUSH_PV2_JP_Multi.mp4",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256829808/movie.293x165.jpg?t=1619139958",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/360794/4dea69636758086c7a02be1cee3c3a5a0ec62706/1750659660/dash_av1.mpd?t=1619139958",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/360794/4dea69636758086c7a02be1cee3c3a5a0ec62706/1750659660/dash_h264.mpd?t=1619139958",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/360794/4dea69636758086c7a02be1cee3c3a5a0ec62706/1750659660/hls_264_master.m3u8?t=1619139958",
+            "id": 256832482,
+            "name": "45_RUSH_PV3_US_Multi.mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256832482/movie.293x165.jpg?t=1619588577",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/365550/69d42fdbaac0af79164b39e8d2bca401e150e169/1750659884/dash_av1.mpd?t=1619588577",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/365550/69d42fdbaac0af79164b39e8d2bca401e150e169/1750659884/dash_h264.mpd?t=1619588577",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/365550/69d42fdbaac0af79164b39e8d2bca401e150e169/1750659884/hls_264_master.m3u8?t=1619588577",
+            "highlight": true
+          },
+          {
+            "id": 256829813,
+            "name": "77_RUSH_PV2_Multi_US_RE.mp4",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256829813/movie.293x165.jpg?t=1619139922",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/1277400/360799/1bb4faf59d3e92b6f9142945a099628e5d747801/1750659702/dash_av1.mpd?t=1619139922",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/360799/1bb4faf59d3e92b6f9142945a099628e5d747801/1750659702/dash_h264.mpd?t=1619139922",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/1277400/360799/1bb4faf59d3e92b6f9142945a099628e5d747801/1750659702/hls_264_master.m3u8?t=1619139922",
             "highlight": true
           },
           {
@@ -1814,7 +1823,7 @@
         },
         "release_date": {
           "coming_soon": false,
-          "date": "8 Jul, 2021"
+          "date": "Jul 8, 2021"
         },
         "support_info": {
           "url": "http://www.capcom.co.jp/support/contact/",
@@ -2719,7 +2728,7 @@
           }
         ],
         "recommendations": {
-          "total": 82346
+          "total": 82360
         },
         "achievements": {
           "total": 100,
@@ -3832,12 +3841,12 @@
           }
         ],
         "price_overview": {
-          "currency": "USD",
-          "initial": 3999,
-          "final": 2999,
+          "currency": "JPY",
+          "initial": 499000,
+          "final": 374200,
           "discount_percent": 25,
-          "initial_formatted": "$39.99",
-          "final_formatted": "$29.99"
+          "initial_formatted": "¥ 4,990",
+          "final_formatted": "¥ 3,742"
         },
         "packages": [
           805461,
@@ -3857,21 +3866,21 @@
                 "packageid": 805461,
                 "percent_savings_text": "-25% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter Wilds - <span class=\"discount_original_price\">$39.99</span> $29.99",
+                "option_text": "Monster Hunter Wilds - <span class=\"discount_original_price\">¥ 4,990</span> ¥ 3,742",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
-                "price_in_cents_with_discount": 2999
+                "price_in_cents_with_discount": 374200
               },
               {
                 "packageid": 1723312,
                 "percent_savings_text": "-25% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter Wilds Gold Edition - <span class=\"discount_original_price\">$79.99</span> $59.99",
+                "option_text": "Monster Hunter Wilds Gold Edition - <span class=\"discount_original_price\">¥ 7,990</span> ¥ 5,992",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
-                "price_in_cents_with_discount": 5999
+                "price_in_cents_with_discount": 599200
               }
             ]
           }
@@ -4039,125 +4048,125 @@
         ],
         "movies": [
           {
-            "id": 257283350,
-            "name": "08_MHWilds_TU4.5_Multi_EN-US_ESRB_1080p",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257283350/f56fc8e58afb3467141df79a3f449fab20649949/movie_600x337.jpg?t=1770710675",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/1302522023/a82634e9f0d94dfa8714df0f49eb06b52f1d4141/1770702331/dash_av1.mpd?t=1770710675",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/1302522023/a82634e9f0d94dfa8714df0f49eb06b52f1d4141/1770702331/dash_h264.mpd?t=1770710675",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/1302522023/a82634e9f0d94dfa8714df0f49eb06b52f1d4141/1770702331/hls_264_master.m3u8?t=1770710675",
+            "id": 257283343,
+            "name": "01_MHWilds_TU4.5_Multi_JP_CERO_1080p",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257283343/497d64f1030d16a3f1f9182f1c9dbd8e337b4f99/movie_600x337.jpg?t=1770710686",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/88733195/5f04c4c5124dff509b83825f15a0a375eca7f6ee/1770702138/dash_av1.mpd?t=1770710686",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/88733195/5f04c4c5124dff509b83825f15a0a375eca7f6ee/1770702138/dash_h264.mpd?t=1770710686",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/88733195/5f04c4c5124dff509b83825f15a0a375eca7f6ee/1770702138/hls_264_master.m3u8?t=1770710686",
             "highlight": true
           },
           {
-            "id": 257247855,
-            "name": "07_MHWilds_TU4_Multi_EN-US_ESRB_1080p",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257247855/a65be8c16e8d198844dfe817412b441c5d1f352e/movie_600x337.jpg?t=1765526400",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/1712528059/5f2ea71813e70496017835eacf5c6a692c51d694/1765506411/dash_av1.mpd?t=1765526400",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/1712528059/5f2ea71813e70496017835eacf5c6a692c51d694/1765506411/dash_h264.mpd?t=1765526400",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/1712528059/5f2ea71813e70496017835eacf5c6a692c51d694/1765506411/hls_264_master.m3u8?t=1765526400",
+            "id": 257247846,
+            "name": "01_MHWilds_TU4_Multi_JP_CERO_1080p",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257247846/7dd5adfddc2581a264ad9e9836fbec16f971fa54/movie_600x337.jpg?t=1765526408",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/885185697/acc4763ae6cb465b2eb6678d86602626d552efdd/1765506021/dash_av1.mpd?t=1765526408",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/885185697/acc4763ae6cb465b2eb6678d86602626d552efdd/1765506021/dash_h264.mpd?t=1765526408",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/885185697/acc4763ae6cb465b2eb6678d86602626d552efdd/1765506021/hls_264_master.m3u8?t=1765526408",
             "highlight": true
           },
           {
-            "id": 257205917,
-            "name": "07_MHWilds_TU3_Multi_EN-US_ESRB_1080p",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257205917/9dfa3c12cb51aefbc31d546a232181be24c19322/movie_600x337.jpg?t=1758783949",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/579320992/dc9315ec7e14950467a8e26e21a8a8a614da7f6d/1758776323/dash_av1.mpd?t=1758783949",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/579320992/dc9315ec7e14950467a8e26e21a8a8a614da7f6d/1758776323/dash_h264.mpd?t=1758783949",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/579320992/dc9315ec7e14950467a8e26e21a8a8a614da7f6d/1758776323/hls_264_master.m3u8?t=1758783949",
+            "id": 257205911,
+            "name": "01_MHWilds_TU3_Multi_JP_CERO_1080p",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257205911/2b51f7d71a037b83d22700a929905561c7d284e8/movie_600x337.jpg?t=1758783965",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/162306443/9c3074f74e027550a7d39127adc6ee9db0ffbd86/1758775972/dash_av1.mpd?t=1758783965",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/162306443/9c3074f74e027550a7d39127adc6ee9db0ffbd86/1758775972/dash_h264.mpd?t=1758783965",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/162306443/9c3074f74e027550a7d39127adc6ee9db0ffbd86/1758775972/hls_264_master.m3u8?t=1758783965",
             "highlight": true
           },
           {
-            "id": 257162156,
-            "name": "07_MHWilds_TU2_Multi_EN-US_ESRB_1080p",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257162156/7abdbb66cc73fe48c5d83286a334fb9e83c6bbe5/movie_600x337.jpg?t=1750999186",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/46243492/f084146664e26fb528c7cf2752cc3f32117ad7e4/1750990489/dash_av1.mpd?t=1750999186",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/46243492/f084146664e26fb528c7cf2752cc3f32117ad7e4/1750990489/dash_h264.mpd?t=1750999186",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/46243492/f084146664e26fb528c7cf2752cc3f32117ad7e4/1750990489/hls_264_master.m3u8?t=1750999186",
+            "id": 257162142,
+            "name": "01_MHWilds_TU2_Multi_JP_CERO_1080p",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257162142/2d43b4963847c9b0c11f05822d9e7f0730f7f1a1/movie_600x337.jpg?t=1750999202",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/2106109176/bff8009274d76dd6efb60b640e7d2a90c85f5347/1750990340/dash_av1.mpd?t=1750999202",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/2106109176/bff8009274d76dd6efb60b640e7d2a90c85f5347/1750990340/dash_h264.mpd?t=1750999202",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/2106109176/bff8009274d76dd6efb60b640e7d2a90c85f5347/1750990340/hls_264_master.m3u8?t=1750999202",
             "highlight": true
           },
           {
-            "id": 257118559,
-            "name": "07_MHWilds_TU1_Multi_US_1080p",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257118559/d9f67f524a5de835fc81740acae8e4178c4dc8d9/movie_600x337.jpg?t=1742961800",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/857809/52bde5e6b2f90e92134bf224f1fd247654224ef8/1748034680/dash_av1.mpd?t=1742961800",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/857809/52bde5e6b2f90e92134bf224f1fd247654224ef8/1748034680/dash_h264.mpd?t=1742961800",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/857809/52bde5e6b2f90e92134bf224f1fd247654224ef8/1748034680/hls_264_master.m3u8?t=1742961800",
+            "id": 257118551,
+            "name": "01_MHWilds_TU1_Multi_JP_1080p",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257118551/243321a056b2bef504925d63356f4cf9af682249/movie_600x337.jpg?t=1742961815",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/857800/6689bd564a0a828e80e9e809fd8c14ab4e62fdd2/1748034200/dash_av1.mpd?t=1742961815",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/857800/6689bd564a0a828e80e9e809fd8c14ab4e62fdd2/1748034200/dash_h264.mpd?t=1742961815",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/857800/6689bd564a0a828e80e9e809fd8c14ab4e62fdd2/1748034200/hls_264_master.m3u8?t=1742961815",
             "highlight": true
           },
           {
-            "id": 257108899,
-            "name": "07_MHWilds_StoryPV_Multi_US_1080p",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257108899/b6cc301baf2b1a852fb956fb6ac547046e48b0ce/movie_600x337.jpg?t=1740977481",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/842763/d2686dfdc37346f52f517d4bba88a0efffea2aef/1748034115/dash_av1.mpd?t=1740977481",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/842763/d2686dfdc37346f52f517d4bba88a0efffea2aef/1748034115/dash_h264.mpd?t=1740977481",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/842763/d2686dfdc37346f52f517d4bba88a0efffea2aef/1748034115/hls_264_master.m3u8?t=1740977481",
+            "id": 257108891,
+            "name": "01_MHWilds_StoryPV_Multi_JP_1080p",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257108891/5780356c1aa33b90ed6950d1f8fdc04f5a05bc4f/movie_600x337.jpg?t=1740977497",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/842755/513c1f81c41301ff223021b7d155980200e5e905/1748034065/dash_av1.mpd?t=1740977497",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/842755/513c1f81c41301ff223021b7d155980200e5e905/1748034065/dash_h264.mpd?t=1740977497",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/842755/513c1f81c41301ff223021b7d155980200e5e905/1748034065/hls_264_master.m3u8?t=1740977497",
             "highlight": true
           },
           {
-            "id": 257097899,
-            "name": "07_MHWilds_PV7_Multi_US_1080p_re",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257097899/14271d82fae23158bde2f51f4af8216d6046ed3a/movie_600x337.jpg?t=1739425873",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/828219/8eb677142bfa1b9e1f21a431e87bc991c5300d04/1748033264/dash_av1.mpd?t=1739425873",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/828219/8eb677142bfa1b9e1f21a431e87bc991c5300d04/1748033264/dash_h264.mpd?t=1739425873",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/828219/8eb677142bfa1b9e1f21a431e87bc991c5300d04/1748033264/hls_264_master.m3u8?t=1739425873",
+            "id": 257097893,
+            "name": "01_MHWilds_PV7_Multi_JP_1080p",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257097893/19f7298e6c77c40d6cecad5b780487d93d71ecb8/movie_600x337.jpg?t=1739425888",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/828213/bcfdd0191f7f2e83a4c1fd12448bc191282b111f/1748033104/dash_av1.mpd?t=1739425888",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/828213/bcfdd0191f7f2e83a4c1fd12448bc191282b111f/1748033104/dash_h264.mpd?t=1739425888",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/828213/bcfdd0191f7f2e83a4c1fd12448bc191282b111f/1748033104/hls_264_master.m3u8?t=1739425888",
             "highlight": true
           },
           {
-            "id": 257094891,
-            "name": "07_MHWilds_PV6_Multi_US_1080p",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257094891/9b5f62e4a58338d475f11a7d95921f0c8f09e5e7/movie_600x337.jpg?t=1739425915",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/823305/f4d85843196d20fe75c73a7b124bdb28ce490156/1748032899/dash_av1.mpd?t=1739425915",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/823305/f4d85843196d20fe75c73a7b124bdb28ce490156/1748032899/dash_h264.mpd?t=1739425915",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/823305/f4d85843196d20fe75c73a7b124bdb28ce490156/1748032899/hls_264_master.m3u8?t=1739425915",
+            "id": 257094885,
+            "name": "01_MHWilds_PV6_Multi_JP_1080p",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257094885/73dde96b2173c8f4ca25ebdb0007f117b6ddf820/movie_600x337.jpg?t=1739425930",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/823299/987f4ac0971da8a2e2ef90cc5b901bbfbbb71eaf/1748032637/dash_av1.mpd?t=1739425930",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/823299/987f4ac0971da8a2e2ef90cc5b901bbfbbb71eaf/1748032637/dash_h264.mpd?t=1739425930",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/823299/987f4ac0971da8a2e2ef90cc5b901bbfbbb71eaf/1748032637/hls_264_master.m3u8?t=1739425930",
             "highlight": true
           },
           {
-            "id": 257068942,
-            "name": "07_MHWilds_PV5_Multi_US_1080p",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257068942/587ceff321831e80b8a2cdace618249c1f6ac209/movie_600x337.jpg?t=1730266615",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/778041/ec63e0e498415252e76dec82aba5c04003fc91ed/1748031278/dash_av1.mpd?t=1730266615",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/778041/ec63e0e498415252e76dec82aba5c04003fc91ed/1748031278/dash_h264.mpd?t=1730266615",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/778041/ec63e0e498415252e76dec82aba5c04003fc91ed/1748031278/hls_264_master.m3u8?t=1730266615",
+            "id": 257068936,
+            "name": "01_MHWilds_PV5_Multi_JP_1080p",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257068936/5826b61de905a84182c50cbae7e11a9e25430af0/movie_600x337.jpg?t=1730266639",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/778035/9c072543015e8906a03a13d9d0a1965c5b37b5bf/1748031233/dash_av1.mpd?t=1730266639",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/778035/9c072543015e8906a03a13d9d0a1965c5b37b5bf/1748031233/dash_h264.mpd?t=1730266639",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/778035/9c072543015e8906a03a13d9d0a1965c5b37b5bf/1748031233/hls_264_master.m3u8?t=1730266639",
             "highlight": true
           },
           {
-            "id": 257069240,
-            "name": "07_MHWilds_PV4_Multi_US_1080p_0926",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257069240/aba4ff6100abadd9343ce4bbf03ddee17b652faf/movie_600x337.jpg?t=1730266687",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/778501/32f11d57bde2b00c4e4a2c7c4b4e2f9c6cabd78f/1748032586/dash_av1.mpd?t=1730266687",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/778501/32f11d57bde2b00c4e4a2c7c4b4e2f9c6cabd78f/1748032586/dash_h264.mpd?t=1730266687",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/778501/32f11d57bde2b00c4e4a2c7c4b4e2f9c6cabd78f/1748032586/hls_264_master.m3u8?t=1730266687",
+            "id": 257069234,
+            "name": "01_MHWilds_PV4_Multi_JP_1080p_0926",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257069234/76c7b075b0433e1c946239a15097f264819521e1/movie_600x337.jpg?t=1730266711",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/778495/a744f61428d7da81234a18dada3334abbad53d0a/1748032566/dash_av1.mpd?t=1730266711",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/778495/a744f61428d7da81234a18dada3334abbad53d0a/1748032566/dash_h264.mpd?t=1730266711",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/778495/a744f61428d7da81234a18dada3334abbad53d0a/1748032566/hls_264_master.m3u8?t=1730266711",
             "highlight": true
           },
           {
-            "id": 257069222,
-            "name": "07_MHWilds_PV3_Multi_EN_1080p",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257069222/ad718a00c58fef2be8371dfd0891afa20729bba3/movie_600x337.jpg?t=1730266759",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/778482/a546ca46b395374b608d5ea091db50133a3bcc8c/1748031840/dash_av1.mpd?t=1730266759",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/778482/a546ca46b395374b608d5ea091db50133a3bcc8c/1748031840/dash_h264.mpd?t=1730266759",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/778482/a546ca46b395374b608d5ea091db50133a3bcc8c/1748031840/hls_264_master.m3u8?t=1730266759",
+            "id": 257069216,
+            "name": "01_MHWilds_PV3_Multi_JP_1080p",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257069216/fc7271ea299859ac2f197a93c9034227c4c28365/movie_600x337.jpg?t=1730266783",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/778476/9c59fd5d572aa2b5082bb6a625d2b8c57ba32c1c/1748031779/dash_av1.mpd?t=1730266783",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/778476/9c59fd5d572aa2b5082bb6a625d2b8c57ba32c1c/1748031779/dash_h264.mpd?t=1730266783",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/778476/9c59fd5d572aa2b5082bb6a625d2b8c57ba32c1c/1748031779/hls_264_master.m3u8?t=1730266783",
             "highlight": true
           },
           {
-            "id": 257027131,
-            "name": "07_MHWilds_PV1_Multi_EN-ESRB_1080P",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257027131/movie.293x165.jpg?t=1717124020",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/707269/c5c5323b5864052515570378903d982e30274191/1748070502/dash_av1.mpd?t=1717124020",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/707269/c5c5323b5864052515570378903d982e30274191/1748070502/dash_h264.mpd?t=1717124020",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/707269/c5c5323b5864052515570378903d982e30274191/1748070502/hls_264_master.m3u8?t=1717124020",
+            "id": 257027125,
+            "name": "01_MHWilds_PV1_Multi_JP_1080P",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257027125/movie.293x165.jpg?t=1717124057",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/707263/dd5e2c2c85aef64a6b05d2f4f16aab8644221c8b/1748070501/dash_av1.mpd?t=1717124057",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/707263/dd5e2c2c85aef64a6b05d2f4f16aab8644221c8b/1748070501/dash_h264.mpd?t=1717124057",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/707263/dd5e2c2c85aef64a6b05d2f4f16aab8644221c8b/1748070501/hls_264_master.m3u8?t=1717124057",
             "highlight": true
           },
           {
-            "id": 256988606,
-            "name": "07_MHWilds_AnnouncePV_Multi_EN_1080P",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256988606/movie.293x165.jpg?t=1702947706",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/639891/ad16cfd910b726ead3fd3413c8f7e2f984563eb1/1748031159/dash_av1.mpd?t=1702947706",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/639891/ad16cfd910b726ead3fd3413c8f7e2f984563eb1/1748031159/dash_h264.mpd?t=1702947706",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/639891/ad16cfd910b726ead3fd3413c8f7e2f984563eb1/1748031159/hls_264_master.m3u8?t=1702947706",
+            "id": 256987574,
+            "name": "01_MHWilds_AnnouncePV_Multi_JP_1080P",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256987574/movie.293x165.jpg?t=1702947738",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2246340/638156/15a5353a0fee2abc054f88674bed73c37af49fe1/1748031157/dash_av1.mpd?t=1702947738",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/638156/15a5353a0fee2abc054f88674bed73c37af49fe1/1748031157/dash_h264.mpd?t=1702947738",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2246340/638156/15a5353a0fee2abc054f88674bed73c37af49fe1/1748031157/hls_264_master.m3u8?t=1702947738",
             "highlight": true
           }
         ],
         "recommendations": {
-          "total": 206386
+          "total": 206425
         },
         "achievements": {
           "total": 50,
@@ -4246,7 +4255,7 @@
         },
         "release_date": {
           "coming_soon": false,
-          "date": "Feb 27, 2025"
+          "date": "28 Feb, 2025"
         },
         "support_info": {
           "url": "http://www.capcom.co.jp/support/contact/",
@@ -5790,7 +5799,7 @@
           }
         ],
         "recommendations": {
-          "total": 6205
+          "total": 6208
         },
         "achievements": {
           "total": 52,
