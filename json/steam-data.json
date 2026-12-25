@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:48:21.672Z",
+  "updatedAt": "2026-12-25T02:39:27.459Z",
   "profile": {
     "steamid": "76561199654646467",
     "name": "FlashDragon",
@@ -9,24 +9,24 @@
   "summary": {
     "owned": 7,
     "played": 7,
-    "hours": 710.8,
-    "average": 101.5
+    "hours": 711.5,
+    "average": 101.6
   },
   "games": {
     "582010": {
       "appid": 582010,
       "name": "Monster Hunter: World",
-      "playtime_2weeks": 686,
-      "playtime_forever": 16652,
+      "playtime_2weeks": 669,
+      "playtime_forever": 16694,
       "img_icon_url": "6ec147f2d423f435e15eb79b3d82f771913de634",
       "has_community_visible_stats": true,
-      "playtime_windows_forever": 16652,
+      "playtime_windows_forever": 16694,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0,
-      "rtime_last_played": 1798039284,
+      "rtime_last_played": 1798129210,
       "playtime_disconnected": 0,
-      "hours": 277.5,
+      "hours": 278.2,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg?t=1791439347",
       "store": {
         "type": "game",
@@ -530,7 +530,7 @@
           }
         ],
         "recommendations": {
-          "total": 324689
+          "total": 324730
         },
         "achievements": {
           "total": 100,
@@ -1734,7 +1734,7 @@
           }
         ],
         "recommendations": {
-          "total": 11955
+          "total": 11957
         },
         "achievements": {
           "total": 48,
@@ -2728,7 +2728,7 @@
           }
         ],
         "recommendations": {
-          "total": 82537
+          "total": 82561
         },
         "achievements": {
           "total": 100,
@@ -4166,7 +4166,7 @@
           }
         ],
         "recommendations": {
-          "total": 206995
+          "total": 207053
         },
         "achievements": {
           "total": 50,
@@ -4900,7 +4900,7 @@
           }
         ],
         "recommendations": {
-          "total": 1711
+          "total": 1713
         },
         "achievements": {
           "total": 50,
@@ -5799,7 +5799,7 @@
           }
         ],
         "recommendations": {
-          "total": 6256
+          "total": 6263
         },
         "achievements": {
           "total": 52,
@@ -6378,7 +6378,7 @@
         },
         "release_date": {
           "coming_soon": false,
-          "date": "10 Dec, 2026"
+          "date": "Dec 10, 2026"
         },
         "support_info": {
           "url": "",
