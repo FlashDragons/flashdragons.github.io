@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:26:43.157Z",
+  "updatedAt": "2026-12-27T01:42:50.599Z",
   "profile": {
     "steamid": "76561199654646467",
     "name": "FlashDragon",
@@ -9,24 +9,24 @@
   "summary": {
     "owned": 7,
     "played": 7,
-    "hours": 712,
-    "average": 101.7
+    "hours": 713.3,
+    "average": 101.9
   },
   "games": {
     "582010": {
       "appid": 582010,
       "name": "Monster Hunter: World",
-      "playtime_2weeks": 693,
-      "playtime_forever": 16719,
+      "playtime_2weeks": 752,
+      "playtime_forever": 16799,
       "img_icon_url": "6ec147f2d423f435e15eb79b3d82f771913de634",
       "has_community_visible_stats": true,
-      "playtime_windows_forever": 16719,
+      "playtime_windows_forever": 16799,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0,
-      "rtime_last_played": 1798216003,
+      "rtime_last_played": 1798299327,
       "playtime_disconnected": 0,
-      "hours": 278.7,
+      "hours": 280,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg?t=1791439347",
       "store": {
         "type": "game",
@@ -530,7 +530,7 @@
           }
         ],
         "recommendations": {
-          "total": 324777
+          "total": 324817
         },
         "achievements": {
           "total": 100,
@@ -1734,7 +1734,7 @@
           }
         ],
         "recommendations": {
-          "total": 11957
+          "total": 11959
         },
         "achievements": {
           "total": 48,
@@ -2728,7 +2728,7 @@
           }
         ],
         "recommendations": {
-          "total": 82584
+          "total": 82614
         },
         "achievements": {
           "total": 100,
@@ -4165,7 +4165,7 @@
           }
         ],
         "recommendations": {
-          "total": 207123
+          "total": 207196
         },
         "achievements": {
           "total": 50,
@@ -4691,7 +4691,6 @@
     "2356560": {
       "appid": 2356560,
       "name": "Monster Hunter Stories",
-      "playtime_2weeks": 11,
       "playtime_forever": 19753,
       "img_icon_url": "6475e52ed5007d7f918325b818e140b683dd8d24",
       "has_community_visible_stats": true,
@@ -4899,7 +4898,7 @@
           }
         ],
         "recommendations": {
-          "total": 1716
+          "total": 1718
         },
         "achievements": {
           "total": 50,
@@ -5798,7 +5797,7 @@
           }
         ],
         "recommendations": {
-          "total": 6265
+          "total": 6270
         },
         "achievements": {
           "total": 52,
@@ -6333,7 +6332,7 @@
     "3065170": {
       "appid": 3065170,
       "name": "Monster Hunter Wilds: Ascendance Beta test",
-      "playtime_2weeks": 88,
+      "playtime_2weeks": 46,
       "playtime_forever": 1015,
       "img_icon_url": "bae6bcf632448a61309a518f85fb174a7313630e",
       "playtime_windows_forever": 1015,
