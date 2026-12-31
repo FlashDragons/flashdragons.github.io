@@ -97,6 +97,7 @@ const translations = {
         "home15": "REDnote",
         "home20": "I like playing video games, and there are some strategies on my website: ",
         "home21": "Wiki Content",
+        "toolbox": "Online Toolbox",
         "home22": ".",
         "home23": "I have archived some forums' pages here: ",
         "home24": "Internet Forums archive",
@@ -172,6 +173,7 @@ const translations = {
         "home15": "小红书",
         "home20": "我喜欢玩电子游戏，我的网站上有一些攻略：",
         "home21": "百科目录",
+        "toolbox": "在线工具箱",
         "home22": "。",
         "home23": "我在这里保存了一些论坛的页面：",
         "home24": "网络论坛档案馆",
@@ -247,6 +249,7 @@ const translations = {
         "home15": "小紅書",
         "home20": "我喜歡玩電子游戲，我的網站上有一些攻略：",
         "home21": "百科目錄",
+        "toolbox": "線上工具箱",
         "home22": "。",
         "home23": "我在這裏保存了一些網絡論壇的頁面：",
         "home24": "網絡論壇檔案館",
@@ -327,6 +330,7 @@ function changeLanguage(lang) {
         if (element.dataset.field === 'name') element.title = element.textContent;
     });
     document.querySelectorAll('a[href^="wiki/"]').forEach(link => link.href = `wiki/?lang=${lang}`);
+    document.querySelectorAll('a[href^="tools/"]').forEach(link => link.href = `tools/?lang=${lang}`);
     document.querySelectorAll('a[href^="bbs/"]').forEach(link => link.href = `bbs/?lang=${lang}`);
     if (typeof updateDateDisplay === 'function') updateDateDisplay(new Date());
 }

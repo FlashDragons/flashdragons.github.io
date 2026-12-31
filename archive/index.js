@@ -95,7 +95,7 @@ function changeLanguage(lang) {
     });
     document.documentElement.lang = lang;
     document.getElementById('languageSelect').value = lang;
-    document.getElementById('homeLink').href = `../?lang=${lang}`;
+    document.getElementById('homeLink').href = `https://flashdragon.top/?lang=${lang}`;
     if (typeof updateDateDisplay === 'function') updateDateDisplay(new Date());
 }
 window.addEventListener('DOMContentLoaded', () => {

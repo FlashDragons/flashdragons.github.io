@@ -43,7 +43,7 @@ function changeLanguage(lang) {
     document.getElementById('languageSelect').value = lang;
     document.getElementById('minecraftLink').href = `minecraft/?lang=${lang}`;
     document.getElementById('mhstLink').href = `MHST/?lang=${lang}`;
-    document.getElementById('homeLink').href = `/?lang=${lang}`;
+    document.getElementById('homeLink').href = `https://flashdragon.top/?lang=${lang}`;
     if (typeof updateDateDisplay === 'function') updateDateDisplay(new Date());
 }
 
