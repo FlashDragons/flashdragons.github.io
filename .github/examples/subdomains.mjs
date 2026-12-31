@@ -1,7 +1,7 @@
 const sites = new Map([
-  ["tools.flashdragon.top", "/tools"],
-  ["wiki.flashdragon.top", "/wiki"],
   ["archive.flashdragon.top", "/archive"],
+  ["files.flashdragon.top", "/downloads"],
+  ["wiki.flashdragon.top", "/wiki"],
 ]);
 const origin = "https://flashdragon.top";
 const shared = /^\/(assets|css|js|json|iframe)\//;
