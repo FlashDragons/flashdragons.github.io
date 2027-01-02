@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:55:14.583Z",
+  "updatedAt": "2027-01-02T02:45:52.924Z",
   "profile": {
     "steamid": "76561199654646467",
     "name": "FlashDragon",
@@ -9,24 +9,24 @@
   "summary": {
     "owned": 7,
     "played": 7,
-    "hours": 718.6,
-    "average": 102.7
+    "hours": 720.8,
+    "average": 103
   },
   "games": {
     "582010": {
       "appid": 582010,
       "name": "Monster Hunter: World",
-      "playtime_2weeks": 915,
-      "playtime_forever": 17118,
+      "playtime_2weeks": 998,
+      "playtime_forever": 17249,
       "img_icon_url": "6ec147f2d423f435e15eb79b3d82f771913de634",
       "has_community_visible_stats": true,
-      "playtime_windows_forever": 17118,
+      "playtime_windows_forever": 17249,
       "playtime_mac_forever": 0,
       "playtime_linux_forever": 0,
       "playtime_deck_forever": 0,
-      "rtime_last_played": 1798733887,
+      "rtime_last_played": 1798816310,
       "playtime_disconnected": 0,
-      "hours": 285.3,
+      "hours": 287.5,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg?t=1791439347",
       "store": {
         "type": "game",
@@ -530,7 +530,7 @@
           }
         ],
         "recommendations": {
-          "total": 325018
+          "total": 325059
         },
         "achievements": {
           "total": 100,
@@ -732,8 +732,8 @@
           },
           {
             "apiname": "Achievement7",
-            "achieved": 0,
-            "unlocktime": 0,
+            "achieved": 1,
+            "unlocktime": 1798797026,
             "name": "One Shall Stand, One Shall Fall",
             "description": ""
           },
@@ -1385,7 +1385,7 @@
         "success": true
       },
       "achievements": {
-        "unlocked": 37,
+        "unlocked": 38,
         "total": 100
       }
     },
@@ -1734,7 +1734,7 @@
           }
         ],
         "recommendations": {
-          "total": 11964
+          "total": 11965
         },
         "achievements": {
           "total": 48,
@@ -2728,7 +2728,7 @@
           }
         ],
         "recommendations": {
-          "total": 82745
+          "total": 82764
         },
         "achievements": {
           "total": 100,
@@ -4165,7 +4165,7 @@
           }
         ],
         "recommendations": {
-          "total": 207591
+          "total": 207690
         },
         "achievements": {
           "total": 50,
@@ -4737,12 +4737,12 @@
           "CAPCOM Co., Ltd."
         ],
         "price_overview": {
-          "currency": "EUR",
+          "currency": "USD",
           "initial": 2999,
           "final": 989,
           "discount_percent": 67,
-          "initial_formatted": "29,99€",
-          "final_formatted": "9,89€"
+          "initial_formatted": "$29.99",
+          "final_formatted": "$9.89"
         },
         "packages": [
           846692,
@@ -4763,7 +4763,7 @@
                 "packageid": 846692,
                 "percent_savings_text": "-67% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter Stories - <span class=\"discount_original_price\">29,99€</span> 9,89€",
+                "option_text": "Monster Hunter Stories - <span class=\"discount_original_price\">$29.99</span> $9.89",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
@@ -4773,7 +4773,7 @@
                 "packageid": 1044762,
                 "percent_savings_text": "-75% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter Stories Collection - <span class=\"discount_original_price\">59,99€</span> 14,99€",
+                "option_text": "Monster Hunter Stories Collection - <span class=\"discount_original_price\">$59.99</span> $14.99",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
@@ -4783,7 +4783,7 @@
                 "packageid": 1044764,
                 "percent_savings_text": "-72% ",
                 "percent_savings": 0,
-                "option_text": "Monster Hunter Stories Deluxe Collection - <span class=\"discount_original_price\">69,99€</span> 19,59€",
+                "option_text": "Monster Hunter Stories Deluxe Collection - <span class=\"discount_original_price\">$69.99</span> $19.59",
                 "option_description": "",
                 "can_get_free_license": "0",
                 "is_free_license": false,
@@ -4879,26 +4879,26 @@
         ],
         "movies": [
           {
-            "id": 257058201,
-            "name": "12_GUTS_OP_Multi_Owned_DE-NoRating",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257058201/movie.293x165.jpg?t=1727337677",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2356560/760878/9e3831590cc3dac2c292b542e179dfd67daccacc/1750812676/dash_av1.mpd?t=1727337677",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2356560/760878/9e3831590cc3dac2c292b542e179dfd67daccacc/1750812676/dash_h264.mpd?t=1727337677",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2356560/760878/9e3831590cc3dac2c292b542e179dfd67daccacc/1750812676/hls_264_master.m3u8?t=1727337677",
+            "id": 257058195,
+            "name": "07_GUTS_OP_Multi_Owned_US",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257058195/movie.293x165.jpg?t=1727337705",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2356560/760871/882b37b5b28bc770f055da836068bc13c4f483ac/1750812676/dash_av1.mpd?t=1727337705",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2356560/760871/882b37b5b28bc770f055da836068bc13c4f483ac/1750812676/dash_h264.mpd?t=1727337705",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2356560/760871/882b37b5b28bc770f055da836068bc13c4f483ac/1750812676/hls_264_master.m3u8?t=1727337705",
             "highlight": true
           },
           {
-            "id": 257005547,
-            "name": "PV1_Multi_Steam Store_DE",
-            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257005547/movie.293x165.jpg?t=1710197939",
-            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2356560/670542/73de1dfe87a258629a0a323b21c1a60cbe9fcfa2/1750812674/dash_av1.mpd?t=1710197939",
-            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2356560/670542/73de1dfe87a258629a0a323b21c1a60cbe9fcfa2/1750812674/dash_h264.mpd?t=1710197939",
-            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2356560/670542/73de1dfe87a258629a0a323b21c1a60cbe9fcfa2/1750812674/hls_264_master.m3u8?t=1710197939",
+            "id": 257005542,
+            "name": "PV1_Multi_Steam Store_EN-NA",
+            "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257005542/movie.293x165.jpg?t=1710197967",
+            "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2356560/670537/547f1b9a1b28f7710eacbd804351929d2a7914bb/1750812672/dash_av1.mpd?t=1710197967",
+            "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2356560/670537/547f1b9a1b28f7710eacbd804351929d2a7914bb/1750812672/dash_h264.mpd?t=1710197967",
+            "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2356560/670537/547f1b9a1b28f7710eacbd804351929d2a7914bb/1750812672/hls_264_master.m3u8?t=1710197967",
             "highlight": true
           }
         ],
         "recommendations": {
-          "total": 1727
+          "total": 1729
         },
         "achievements": {
           "total": 50,
@@ -4987,7 +4987,7 @@
         },
         "release_date": {
           "coming_soon": false,
-          "date": "13 Jun, 2024"
+          "date": "Jun 13, 2024"
         },
         "support_info": {
           "url": "http://www.capcom.co.jp/support/contact/",
@@ -5797,7 +5797,7 @@
           }
         ],
         "recommendations": {
-          "total": 6305
+          "total": 6312
         },
         "achievements": {
           "total": 52,
